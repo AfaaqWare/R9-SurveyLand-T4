@@ -1,3 +1,3 @@
-# Feature modules
+# Modules
 
-Create one folder per feature here. Each feature can contain its own API calls, components, hooks, types, and utilities.
+Each folder here is a self-contained piece of the app, such as `dashboard`, `guest`, or `auth`. A module can contain its own API calls, components, hooks, types, and utilities.
