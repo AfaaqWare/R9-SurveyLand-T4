@@ -20,208 +20,209 @@
   }
 }
 
-/* ========== @utility tokens (variant-capable) ========== */
-@layer utilities {
-  /* ================= Brand ================= */
-  .ds-bg-primary {
-    background-color: var(--color-primary);
-  }
-  .ds-primary-300 {
-    background-color: var(--color-primary-300);
-  }
-  .ds-bg-primary-600 {
-    background-color: var(--color-primary-600);
-  }
-  .ds-bg-secondary {
-    background-color: var(--color-secondary);
-  }
+/* ========== Custom utilities ========== */
+/* Defined with `@utility` (not `@layer utilities`) so Tailwind IntelliSense
+   suggests them in `className`, and variants like `hover:ds-bg-primary` work. */
 
-  /* ================= Background ================= */
-  .ds-bg {
-    background-color: var(--color-bg);
-  }
-  .ds-bg-secondary-alt {
-    background-color: var(--color-text-secondary);
-  }
-  .ds-bg-card {
-    background-color: var(--color-bg-card);
-  }
-  .ds-bg-form {
-    background-color: var(--color-form);
-  }
-  .ds-bg-survey-form {
-    background-color: var(--color-bg-survyForm);
-  }
-  .ds-bg-disabled {
-    background-color: var(--color-bg-disabled);
-  }
-  .ds-bg-table {
-    background-color: var(--color-bg-table);
-  }
-  .ds-bg-primary-200 {
-    background-color: var(--color-primary-200);
-  }
-  .ds-bg-primary-300 {
-    background-color: var(--color-primary-300);
-  }
+/* ================= Brand ================= */
+@utility ds-bg-primary {
+  background-color: var(--color-primary);
+}
+@utility ds-primary-300 {
+  background-color: var(--color-primary-300);
+}
+@utility ds-bg-primary-600 {
+  background-color: var(--color-primary-600);
+}
+@utility ds-bg-secondary {
+  background-color: var(--color-secondary);
+}
 
-  /* ================= Status ================= */
-  .ds-bg-success {
-    background-color: var(--color-success);
-  }
-  .ds-bg-success-soft {
-    background-color: var(--color-success-bg);
-  }
-  .ds-bg-danger-soft {
-    background-color: var(--color-danger-bg);
-  }
-  .ds-bg-role-soft {
-    background-color: var(--color-role-bg);
-  }
+/* ================= Background ================= */
+@utility ds-bg {
+  background-color: var(--color-bg);
+}
+@utility ds-bg-secondary-alt {
+  background-color: var(--color-text-secondary);
+}
+@utility ds-bg-card {
+  background-color: var(--color-bg-card);
+}
+@utility ds-bg-form {
+  background-color: var(--color-form);
+}
+@utility ds-bg-survey-form {
+  background-color: var(--color-bg-survyForm);
+}
+@utility ds-bg-disabled {
+  background-color: var(--color-bg-disabled);
+}
+@utility ds-bg-table {
+  background-color: var(--color-bg-table);
+}
+@utility ds-bg-primary-200 {
+  background-color: var(--color-primary-200);
+}
+@utility ds-bg-primary-300 {
+  background-color: var(--color-primary-300);
+}
 
-  /* ================= Dashboard stats ================= */
-  .ds-bg-stats-teal {
-    background-color: var(--color-stats-teal);
-  }
-  .ds-bg-stats-teal-soft {
-    background-color: var(--color-stats-teal-bg);
-  }
-  .ds-bg-stats-orange {
-    background-color: var(--color-stats-orange);
-  }
-  .ds-bg-stats-orange-soft {
-    background-color: var(--color-stats-orange-bg);
-  }
-  .ds-bg-stats-green {
-    background-color: var(--color-stats-green);
-  }
-  .ds-bg-stats-green-soft {
-    background-color: var(--color-stats-green-bg);
-  }
-  .ds-bg-stats-purple {
-    background-color: var(--color-stats-purple);
-  }
-  .ds-bg-stats-purple-soft {
-    background-color: var(--color-stats-purple-bg);
-  }
-  .ds-bg-stats-blue {
-    background-color: var(--color-stats-blue);
-  }
-  .ds-bg-stats-blue-soft {
-    background-color: var(--color-stats-blue-bg);
-  }
-  .ds-bg-stats-gray {
-    background-color: var(--color-stats-gray);
-  }
-  .ds-bg-stats-gray-soft {
-    background-color: var(--color-stats-gray-bg);
-  }
+/* ================= Status ================= */
+@utility ds-bg-success {
+  background-color: var(--color-success);
+}
+@utility ds-bg-success-soft {
+  background-color: var(--color-success-bg);
+}
+@utility ds-bg-danger-soft {
+  background-color: var(--color-danger-bg);
+}
+@utility ds-bg-role-soft {
+  background-color: var(--color-role-bg);
+}
 
-  /* ================= Survey status ================= */
-  .ds-bg-status-draft {
-    background-color: var(--color-status-draft);
-  }
-  .ds-bg-status-published {
-    background-color: var(--color-status-published);
-  }
-  .ds-bg-status-closed {
-    background-color: var(--color-status-closed);
-  }
+/* ================= Dashboard stats ================= */
+@utility ds-bg-stats-teal {
+  background-color: var(--color-stats-teal);
+}
+@utility ds-bg-stats-teal-soft {
+  background-color: var(--color-stats-teal-bg);
+}
+@utility ds-bg-stats-orange {
+  background-color: var(--color-stats-orange);
+}
+@utility ds-bg-stats-orange-soft {
+  background-color: var(--color-stats-orange-bg);
+}
+@utility ds-bg-stats-green {
+  background-color: var(--color-stats-green);
+}
+@utility ds-bg-stats-green-soft {
+  background-color: var(--color-stats-green-bg);
+}
+@utility ds-bg-stats-purple {
+  background-color: var(--color-stats-purple);
+}
+@utility ds-bg-stats-purple-soft {
+  background-color: var(--color-stats-purple-bg);
+}
+@utility ds-bg-stats-blue {
+  background-color: var(--color-stats-blue);
+}
+@utility ds-bg-stats-blue-soft {
+  background-color: var(--color-stats-blue-bg);
+}
+@utility ds-bg-stats-gray {
+  background-color: var(--color-stats-gray);
+}
+@utility ds-bg-stats-gray-soft {
+  background-color: var(--color-stats-gray-bg);
+}
 
-  /* ================= Text ================= */
-  .ds-text-primary {
-    color: var(--color-text-primary);
-  }
-  .ds-text-secondary {
-    color: var(--color-text-secondary);
-  }
-  .ds-text-disabled {
-    color: var(--color-text-disabled);
-  }
-  .ds-text-faqcard {
-    color: var(--color-text-faqcard);
-  }
-  .ds-text-dash {
-    color: var(--color-text-dash);
-  }
-  .ds-text-dash-secondary {
-    color: var(--color-text-dash-secondary);
-  }
-  .ds-text-panel {
-    color: var(--color-text-panel);
-  }
-  .ds-text-primary-brand {
-    color: var(--color-primary);
-  }
-  .ds-text-secondary-brand {
-    color: var(--color-secondary);
-  }
-  .ds-text-success {
-    color: var(--color-success);
-  }
-  .ds-text-error {
-    color: var(--color-error);
-  }
-  .ds-text-role {
-    color: var(--color-role);
-  }
+/* ================= Survey status ================= */
+@utility ds-bg-status-draft {
+  background-color: var(--color-status-draft);
+}
+@utility ds-bg-status-published {
+  background-color: var(--color-status-published);
+}
+@utility ds-bg-status-closed {
+  background-color: var(--color-status-closed);
+}
 
-  /* ================= Borders ================= */
-  .ds-border {
-    border-color: var(--border-color);
-  }
-  .ds-border-alt {
-    border-color: var(--border-color-alt);
-  }
-  .ds-border-card {
-    border-color: var(--border-color-card);
-  }
-  .ds-border-muted {
-    border-color: var(--border-color-muted);
-  }
-  .ds-border-focus {
-    border-color: var(--border-color-focus);
-  }
-  .ds-border-primary {
-    border-color: var(--color-primary);
-  }
-  .ds-border-secondary {
-    border-color: var(--color-secondary);
-  }
-  .ds-border-error {
-    border-color: var(--color-error);
-  }
+/* ================= Text ================= */
+@utility ds-text-primary {
+  color: var(--color-text-primary);
+}
+@utility ds-text-secondary {
+  color: var(--color-text-secondary);
+}
+@utility ds-text-disabled {
+  color: var(--color-text-disabled);
+}
+@utility ds-text-faqcard {
+  color: var(--color-text-faqcard);
+}
+@utility ds-text-dash {
+  color: var(--color-text-dash);
+}
+@utility ds-text-dash-secondary {
+  color: var(--color-text-dash-secondary);
+}
+@utility ds-text-panel {
+  color: var(--color-text-panel);
+}
+@utility ds-text-primary-brand {
+  color: var(--color-primary);
+}
+@utility ds-text-secondary-brand {
+  color: var(--color-secondary);
+}
+@utility ds-text-success {
+  color: var(--color-success);
+}
+@utility ds-text-error {
+  color: var(--color-error);
+}
+@utility ds-text-role {
+  color: var(--color-role);
+}
 
-  /* ================= Shadows ================= */
-  .ds-shadow-sm {
-    box-shadow: var(--shadow-sm);
-  }
-  .ds-shadow-md {
-    box-shadow: var(--shadow-md);
-  }
-  .ds-shadow-lg {
-    box-shadow: var(--shadow-lg);
-  }
-  .ds-shadow-card {
-    box-shadow: var(--shadow-card);
-  }
-  .ds-shadow-faq-card {
-    box-shadow: var(--shadow-faq-card);
-  }
+/* ================= Borders ================= */
+@utility ds-border {
+  border-color: var(--border-color);
+}
+@utility ds-border-alt {
+  border-color: var(--border-color-alt);
+}
+@utility ds-border-card {
+  border-color: var(--border-color-card);
+}
+@utility ds-border-muted {
+  border-color: var(--border-color-muted);
+}
+@utility ds-border-focus {
+  border-color: var(--border-color-focus);
+}
+@utility ds-border-primary {
+  border-color: var(--color-primary);
+}
+@utility ds-border-secondary {
+  border-color: var(--color-secondary);
+}
+@utility ds-border-error {
+  border-color: var(--color-error);
+}
 
-  /* ================= Focus & motion ================= */
-  .ds-focus-ring {
-    outline: var(--focus-ring-width) solid var(--focus-ring-color);
-    outline-offset: 2px;
-  }
-  .ds-transition {
-    transition-property: color, background-color, border-color, box-shadow, opacity, transform;
-    transition-duration: var(--motion-normal);
-    transition-timing-function: var(--ease-out);
-  }
-  .ds-transition-fast {
-    transition-property: color, background-color, border-color, box-shadow, opacity, transform;
-    transition-duration: var(--motion-fast);
-    transition-timing-function: var(--ease-out);
-  }
+/* ================= Shadows ================= */
+@utility ds-shadow-sm {
+  box-shadow: var(--shadow-sm);
+}
+@utility ds-shadow-md {
+  box-shadow: var(--shadow-md);
+}
+@utility ds-shadow-lg {
+  box-shadow: var(--shadow-lg);
+}
+@utility ds-shadow-card {
+  box-shadow: var(--shadow-card);
+}
+@utility ds-shadow-faq-card {
+  box-shadow: var(--shadow-faq-card);
+}
+
+/* ================= Focus & motion ================= */
+@utility ds-focus-ring {
+  outline: var(--focus-ring-width) solid var(--focus-ring-color);
+  outline-offset: 2px;
+}
+@utility ds-transition {
+  transition-property: color, background-color, border-color, box-shadow, opacity, transform;
+  transition-duration: var(--motion-normal);
+  transition-timing-function: var(--ease-out);
+}
+@utility ds-transition-fast {
+  transition-property: color, background-color, border-color, box-shadow, opacity, transform;
+  transition-duration: var(--motion-fast);
+  transition-timing-function: var(--ease-out);
 }

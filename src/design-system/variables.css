@@ -22,12 +22,13 @@
   --color-card-foreground: var(--card-foreground);
   --color-popover: var(--popover);
   --color-popover-foreground: var(--popover-foreground);
-  --color-primary: var(--primary);
+  --color-primary: var(--gold-normal);
   --color-primary-foreground: var(--primary-foreground);
-  --color-primary-hover: var(--color-primary-hover);
-  --color-secondary: var(--secondary);
+  --color-primary-hover: var(--gold-normal-hover);
+  --color-secondary: var(--blue-normal);
   --color-secondary-foreground: var(--secondary-foreground);
-  --color-secondary-hover: var(--color-secondary-hover);
+  --color-secondary-hover: var(--blue-normal-hover);
+  --color-blue-dark: var(--blue-dark);
   --color-muted: var(--muted);
   --color-muted-foreground: var(--muted-foreground);
   --color-accent: var(--accent);
