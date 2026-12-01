@@ -14,3 +14,9 @@
 		heroBg,
 	}
 */
+
+import  heroAbout from '@/assets/images/hero-about.jpg'
+
+export{
+	heroAbout
+}
