@@ -15,11 +15,12 @@
 // }
 
 import { MapSearchSection } from "@/modules/guest/components/organisms/home/MapSearchSection"
-
+import {SpecialDevelpoersSec}  from "@/modules/guest/components/organisms/SpecialDevelpoersSec"
 export default function Home() {
   return (
     <main>
       <MapSearchSection />
+	  <SpecialDevelpoersSec />	
     </main>
   )
 }
