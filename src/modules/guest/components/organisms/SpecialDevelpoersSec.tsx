@@ -4,7 +4,7 @@ import { marqueItems } from '@/assets/images/images';
 
 export function SpecialDevelpoersSec() {
   return (
-    <section className="flex flex-col py-12 px-4 bg-white w-full overflow-hidden">
+    <section className="flex flex-col py-12 px-4 bg-background w-full overflow-hidden">
       <SectionHeading
         title="المطورون المميزون"
         subtitle="شركاء النجاح وأكبر المطورين العقاريين في جمهورية مصر العربية"
