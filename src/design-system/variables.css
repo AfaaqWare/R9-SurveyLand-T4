@@ -1,0 +1,279 @@
+/* -------------------------------------------------- */
+/*  Design Tokens - Used Globally Across the Project  */
+/* -------------------------------------------------- */
+
+/*
+ * 1) Tailwind bridge (build time)
+ * Tells Tailwind which color names exist, so it can create classes like
+ * `bg-primary`, `text-foreground`, and `border-border`.
+ * The real color values are set in the `:root` bridge at the bottom of this file.
+ * Keep this block above `@layer theme` so the real values win.
+ */
+@theme inline {
+  /* Typography */
+  --font-sans: var(--font-cairo), sans-serif;
+  --font-heading: var(--font-cairo), sans-serif;
+  --font-mono: var(--font-geist-mono), ui-monospace, monospace;
+
+  /* Color names Tailwind can use */
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary-hover: var(--color-primary-hover);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-secondary-hover: var(--color-secondary-hover);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+
+  /* Radius */
+  --radius-sm: var(--radius-sm);
+  --radius-md: var(--radius-md);
+  --radius-lg: var(--radius-lg);
+  --radius-xl: var(--radius-xl);
+  --radius-2xl: var(--radius-2xl);
+  --radius-3xl: var(--radius-3xl);
+  --radius-4xl: var(--radius-4xl);
+
+  /* Shadows */
+  --shadow-sm: var(--shadow-sm);
+  --shadow-md: var(--shadow-md);
+  --shadow-lg: var(--shadow-lg);
+  --shadow-card: var(--shadow-card);
+  --shadow-faq-card: var(--shadow-faq-card);
+}
+
+@layer theme {
+  :root {
+    /* ================= Color Palette ================= */
+    /* Blue */
+    --blue-light: #eaecef;
+    --blue-light-hover: #e0e2e7;
+    --blue-light-active: #bfc3cd;
+    --blue-normal: #2f3f5d;
+    --blue-normal-hover: #2a3954;
+    --blue-normal-active: #26324a;
+    --blue-dark: #232f46;
+    --blue-dark-hover: #1c2638;
+    --blue-dark-active: #151c2a;
+    --blue-darker: #101621;
+
+    /* Gold */
+    --gold-light: #f8f6f0;
+    --gold-light-hover: #f5f2e8;
+    --gold-light-active: #e9e3d0;
+    --gold-normal: #b9a666;
+    --gold-normal-hover: #a7955c;
+    --gold-normal-active: #948552;
+    --gold-dark: #8b7d4d;
+    --gold-dark-hover: #6f643d;
+    --gold-dark-active: #534b2e;
+    --gold-darker: #413a24;
+
+
+    /* Brand Colors */
+    --color-primary: var(--gold-normal);
+    --color-primary-hover: var(--gold-normal-hover);
+    --color-primary-200: var(--gold-light-active);
+    --color-primary-300: var(--gold-light);
+    --color-primary-600: var(--gold-dark);
+    --color-secondary: var(--blue-normal);
+    --color-secondary-hover: var(--blue-normal-hover);
+
+    /* UI Backgrounds */
+    --color-bg: #F5F2E8;
+    --color-bg-alt: #f9f9fb;
+    --color-bg-card: #ffffff;
+    --color-dashboard-control-active-border: #1bbfc4;
+    --color-dashboard-role-selected-bg: #e9f7f8;
+    --color-dashboard-role-icon-bg: #f7f9fb;
+    --color-form: #eff0f3;
+    --color-bg-survyForm: #f6fbfc;
+    --color-text-panel: #ffffff;
+    --color-bg-disabled: #eff0f3;
+    --color-bg-table: #f8f9fb;
+
+    /* Status Colors */
+    --color-success: #16a34a;
+    --color-success-bg: #d1fae5;
+    --color-danger-bg: #fee2e2;
+    --color-role: #b45309;
+    --color-role-bg: #ffedd5;
+
+    /* Text Colors */
+    --color-text-primary: #1e1f24;
+    --color-text-secondary: #62636c;
+    --color-text-disabled: #80828d;
+    --color-text-faqcard: #1e1f24;
+    --color-text-dash: #000;
+    --color-text-dash-secondary: #000;
+
+    --color-error: #ef4444;
+
+    /* Dashboard */
+    --color-stats-teal: #00b7c1;
+    --color-stats-teal-bg: #dbf8fa;
+
+    --color-stats-orange: #eda321;
+    --color-stats-orange-bg: #fff3d9;
+
+    --color-stats-green: #359e63;
+    --color-stats-green-bg: #e2f3eb;
+
+    --color-stats-purple: #8260dc;
+    --color-stats-purple-bg: #eee9ff;
+    --color-stats-blue: #3679e9;
+    --color-stats-blue-bg: #dff6f7;
+    --color-stats-gray: #454d56;
+    --color-stats-gray-bg: #f4f5f7;
+
+    /* Borders */
+    --border-width-sm: 1px;
+    --border-width-md: 2px;
+    --border-color: #e5e7eb;
+    --border-color-alt: #d1d5db;
+    --border-color-card: #f5f5f5;
+    --border-color-muted: var(--color-primary-200);
+    --border-color-focus: var(--color-primary-600);
+
+    /* Border Radius */
+    --radius-sm: 4px;
+    --radius-dashboard-control: 7px;
+    --radius-md: 10px;
+    --radius-lg: 16px;
+    --radius-xl: 20px;
+    --radius-2xl: 24px;
+    --radius-3xl: 28px;
+    --radius-4xl: 32px;
+
+    /* Shadows */
+    --shadow-sm: 0 1px 3px rgba(233, 227, 227, 0.31);
+    --shadow-md: 0 4px 6px rgba(175, 169, 169, 0.722);
+    --shadow-lg: 0 10px 20px rgba(188, 179, 179, 0.84);
+    --shadow-faq-card: 0 var(--space-sm) var(--space-sm) rgba(0, 0, 8, 0.08);
+    --shadow-card: 0 8px 32px rgba(0, 0, 0, 0.15), 0 2px 8px rgba(0, 0, 0, 0.08);
+
+    /* Interaction States */
+    --state-hover-opacity: 0.9;
+    --state-active-opacity: 0.8;
+    --state-disabled-opacity: 0.5;
+
+    /* Opacity */
+    --opacity-disabled: 0.5;
+    --opacity-muted: 0.7;
+    --quick-action-bg-opacity: 6%;
+
+    /* Focus */
+    --focus-ring-color: var(--color-primary);
+    --focus-ring-width: 2px;
+
+    /* Typography */
+    --font-sans: var(--font-cairo), sans-serif;
+    --font-heading: var(--font-cairo), sans-serif;
+    --title-xl: clamp(2.5rem, 1.5rem + 4vw, 4rem); /* 40 → 64px */
+    --title-lg: clamp(2rem, 1.4rem + 2.5vw, 3rem); /* 32 → 48px */
+    --title-md: clamp(1.5rem, 1.2rem + 1.5vw, 2rem); /* 24 → 32px */
+    --title-sm: clamp(1.25rem, 1.1rem + 0.7vw, 1.5rem);
+
+    --text-2xs: 0.5625rem;
+    --text-xs: 0.75rem;
+    --text-dashboard-label: 0.8125rem;
+    --text-sm: 0.875rem;
+    --text-base: 1rem;
+    --text-md: clamp(1rem, 0.95rem + 0.3vw, 1.2rem);
+    --text-lg: clamp(1.5rem, 1.2rem + 1.5vw, 2rem);
+    --text-xl: clamp(2rem, 1.4rem + 3vw, 3rem);
+
+    /* Line Heights */
+    --leading-tight: 1.2;
+    --leading-dashboard-control: 1.4;
+    --leading-dashboard-option: 1.5;
+    --leading-normal: 1.5;
+    --leading-relaxed: 1.75;
+
+    /* Spacing */
+    --space-2xs: 1px;
+    --space-xs: 4px;
+    --space-dashboard-control-offset: 7px;
+    --space-dashboard-option-gap: 9px;
+    --space-sm: 8px;
+    --space-md: 16px;
+    --space-lg: 20px;
+    --space-xl: 24px;
+    --space-2xl: 28px;
+    --space-3xl: 32px;
+    --space-4xl: 36px;
+
+    /* Motion */
+    --motion-fast: 150ms;
+    --motion-normal: 300ms;
+    --ease-out: ease-out;
+
+    /* font-weight */
+    --font-regular: 400;
+    --font-medium: 500;
+    --font-bold: 700;
+    --font-extrabold: 900;
+
+    /* ================= shadcn/ui bridge (runtime) ================= */
+    /* Gives the shadcn variables their real values.
+       For example: `--primary` is our gold, `--background` is our page color.
+       This is what classes like `bg-primary` and `text-foreground` resolve to. */
+    --background: var(--color-bg);
+    --foreground: var(--color-text-primary);
+    --card: var(--color-bg-card);
+    --card-foreground: var(--color-text-primary);
+    --popover: var(--color-bg-alt);
+    --popover-foreground: var(--color-text-primary);
+    --primary: var(--color-primary);
+    --primary-foreground: var(--blue-darker);
+    --secondary: var(--color-secondary);
+    --secondary-foreground: #ffffff;
+    --muted: var(--color-form);
+    --muted-foreground: var(--color-text-secondary);
+    --accent: var(--color-primary-300);
+    --accent-foreground: var(--color-text-primary);
+    --destructive: var(--color-error);
+    --border: var(--border-color);
+    --input: var(--border-color-alt);
+    --ring: var(--focus-ring-color);
+    --chart-1: var(--color-stats-teal);
+    --chart-2: var(--color-stats-orange);
+    --chart-3: var(--color-stats-green);
+    --chart-4: var(--color-stats-purple);
+    --chart-5: var(--color-stats-blue);
+    --radius: var(--radius-md);
+    --sidebar: var(--color-bg-alt);
+    --sidebar-foreground: var(--color-text-primary);
+    --sidebar-primary: var(--color-primary);
+    --sidebar-primary-foreground: var(--blue-darker);
+    --sidebar-accent: var(--color-primary-300);
+    --sidebar-accent-foreground: var(--color-text-primary);
+    --sidebar-border: var(--border-color);
+    --sidebar-ring: var(--focus-ring-color);
+  }
+}
