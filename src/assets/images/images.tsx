@@ -14,3 +14,7 @@
 		heroBg,
 	}
 */
+
+import mapPreview from "@/assets/images/تفعيل الموقع.jpg"
+
+export { mapPreview }
