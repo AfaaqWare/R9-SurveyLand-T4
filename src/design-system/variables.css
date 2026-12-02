@@ -135,7 +135,8 @@
     --color-text-dash: #000;
     --color-text-dash-secondary: #000;
     --color-text-title:#1c2638;
-
+    --color-text-description: #5e5d5d;
+    --color-text-gold: #6f643d;
     --color-error: #ef4444;
 
 
@@ -219,6 +220,7 @@
     --text-lg: clamp(1.5rem, 1.2rem + 1.5vw, 2rem);
     --text-xl: clamp(2rem, 1.4rem + 3vw, 3rem);
     --text-body-lg: clamp(1rem, 0.95rem + 0.22vw, 1.125rem);     /* 16 → 18px */
+    --text-body-xl: clamp(1.125rem, 1.02rem + 0.44vw, 1.375rem); /* 18 → 22px */
 
     /* Line Heights */
     --leading-tight: 1.2;
