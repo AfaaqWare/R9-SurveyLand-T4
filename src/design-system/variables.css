@@ -254,6 +254,9 @@
     --font-bold: 700;
     --font-extrabold: 900;
 
+   /* Layout */
+    --container-width: 1240px;
+
     /* ================= shadcn/ui bridge (runtime) ================= */
     /* Gives the shadcn variables their real values.
        For example: `--primary` is our gold, `--background` is our page color.
