@@ -14,3 +14,6 @@
 		heroBg,
 	}
 */
+import heroImage from "@/assets/images/hero-image.jpg";
+
+export { heroImage };
