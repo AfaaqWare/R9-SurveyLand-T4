@@ -4,7 +4,7 @@ import { NextIntlClientProvider } from "next-intl";
 import { getLocale, getMessages } from "next-intl/server";
 import { DirectionProvider } from "@/shared/components/ui/direction";
 import "./globals.css";
-
+import '../../node_modules/@fortawesome/fontawesome-free/css/all.min.css'
 const cairo = Cairo({
   variable: "--font-cairo",
   subsets: ["arabic", "latin", "latin-ext"],
