@@ -1,7 +1,7 @@
 import React from "react";
-import Heading from "../atoms/heading";
-import Paragraph from "./../atoms/paragraph";
 import Btn from "../atoms/Btn";
+import Heading from "../atoms/Heading";
+import Paragraph from "../atoms/Paragraph";
 
 export default function ReviewSection() {
   return (

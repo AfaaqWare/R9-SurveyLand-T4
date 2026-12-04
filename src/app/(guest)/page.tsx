@@ -1,12 +1,13 @@
-import ReviewSection from '@/modules/guest/components/organisms/reviewSection'
-import TestimonialCard from '@/modules/guest/components/organisms/testimonialCard'
-import React from 'react'
+
+import ReviewSection from "@/modules/guest/components/organisms/ReviewSection";
+import TestimonialCard from "@/modules/guest/components/organisms/TestimonialCard";
+import React from "react";
 
 export default function () {
   return (
-	<>
-	<ReviewSection/>
-	<TestimonialCard/>
-	</>
-  )
+    <>
+      <ReviewSection />
+      <TestimonialCard />
+    </>
+  );
 }

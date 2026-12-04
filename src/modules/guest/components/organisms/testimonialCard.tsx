@@ -1,34 +1,9 @@
 import React from "react";
-import Paragraph from "./../atoms/paragraph";
-import avatar1 from "../../../../assets/images/avatar1.png.jpg";
-import avatar2 from "../../../../assets/images/avatar2.png.jpg";
-import avatar3 from "../../../../assets/images/avatar3.png.jpg";
+import Paragraph from "../atoms/Paragraph";
 import Image from "next/image";
+import { cards } from "../../utils/testimonial-cards-data";
 
-const cards = [
-  {
-    id: 1,
-    avatar: avatar1,
-    rating: 5,
-    name: "احمد محمد ",
-    content: "أعجبني قسم المقترحات—حفظت قائمة وتابعت معها حتى المعاينة.",
-  },
-  {
-    id: 2,
-    avatar: avatar2,
-    rating: 5,
-    name: "عبدالله احمد",
-    content: "أعجبني قسم المقترحات—حفظت قائمة وتابعت معها حتى المعاينة.",
-  },
-  {
-    id: 3,
-    avatar: avatar3,
-    rating: 5,
-    name: "عزه الوشاحي",
-    content: "أعجبني قسم المقترحات—حفظت قائمة وتابعت معها حتى المعاينة.",
-  },
-];
-
+ 
 export default function TestimonialCard() {
   return (
     <div className="flex m-[16px] items-center justify-center gap-[36px] ">
