@@ -5,7 +5,7 @@ import { getLocale, getMessages } from "next-intl/server";
 import { DirectionProvider } from "@/shared/components/ui/direction";
 import "./globals.css";
 import Navbar from "@/modules/guest/components/molecules/Navbar";
-import Footer from "@/modules/guest/components/molecules/Footer";
+import Footer from "@/modules/guest/components/organisms/Footer";
 
 const cairo = Cairo({
   variable: "--font-cairo",

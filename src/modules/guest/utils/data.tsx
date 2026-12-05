@@ -1,8 +1,4 @@
-export interface NavItem {
-  id: number;
-  title: string;
-  link: string;
-}
+import { NavItem } from "../types/types";
 
 const NavData: NavItem[] = [
   { id: 1, title: "الرئيسية", link: "/" },
