@@ -1,9 +1,10 @@
-import UserJourney from "../../modules/guest/components/organisms/UserJourney";
-
+import UserJourney from "@/modules/guest/components/organisms/UserJourney";
 export default function Home() {
   return (
-    <div className="">
+    <div>
 		<UserJourney/>
     </div>
+
+
   )
 }

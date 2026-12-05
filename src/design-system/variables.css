@@ -117,6 +117,8 @@
     --color-text-panel: #ffffff;
     --color-bg-disabled: #eff0f3;
     --color-bg-table: #f8f9fb;
+    --color-badge-gold-bg: #eadfbb;
+
 
     /* Status Colors */
     --color-success: #16a34a;
@@ -132,9 +134,20 @@
     --color-text-faqcard: #1e1f24;
     --color-text-dash: #000;
     --color-text-dash-secondary: #000;
+
     --color-text-description: #6f643d; 
     
+
+    --color-text-title:#1c2638;
+    --color-text-description: #5e5d5d;
+    --color-text-gold: #6f643d;
+
     --color-error: #ef4444;
+
+
+    
+
+
 
     /* Dashboard */
     --color-stats-teal: #00b7c1;
@@ -166,6 +179,7 @@
     --radius-sm: 4px;
     --radius-dashboard-control: 7px;
     --radius-md: 10px;
+    --radius-control: 12px;
     --radius-lg: 16px;
     --radius-xl: 20px;
     --radius-2xl: 24px;
@@ -178,6 +192,7 @@
     --shadow-lg: 0 10px 20px rgba(188, 179, 179, 0.84);
     --shadow-faq-card: 0 var(--space-sm) var(--space-sm) rgba(0, 0, 8, 0.08);
     --shadow-card: 0 8px 32px rgba(0, 0, 0, 0.15), 0 2px 8px rgba(0, 0, 0, 0.08);
+    --shadow-badge: 0 4px 4px rgba(0, 0, 0, 0.1);
 
     /* Interaction States */
     --state-hover-opacity: 0.9;
@@ -200,7 +215,7 @@
     --title-lg: clamp(2rem, 1.4rem + 2.5vw, 3rem); /* 32 → 48px */
     --title-md: clamp(1.5rem, 1.2rem + 1.5vw, 2rem); /* 24 → 32px */
     --title-sm: clamp(1.25rem, 1.1rem + 0.7vw, 1.5rem);
-
+    --title-xs: clamp(1.125rem, 1.02rem + 0.44vw, 1.375rem); /* 18 → 22px */
     --text-2xs: 0.5625rem;
     --text-xs: 0.75rem;
     --text-dashboard-label: 0.8125rem;
@@ -209,6 +224,8 @@
     --text-md: clamp(1rem, 0.95rem + 0.3vw, 1.2rem);
     --text-lg: clamp(1.5rem, 1.2rem + 1.5vw, 2rem);
     --text-xl: clamp(2rem, 1.4rem + 3vw, 3rem);
+    --text-body-lg: clamp(1rem, 0.95rem + 0.22vw, 1.125rem);     /* 16 → 18px */
+    --text-body-xl: clamp(1.125rem, 1.02rem + 0.44vw, 1.375rem); /* 18 → 22px */
 
     /* Line Heights */
     --leading-tight: 1.2;
@@ -216,6 +233,7 @@
     --leading-dashboard-option: 1.5;
     --leading-normal: 1.5;
     --leading-relaxed: 1.75;
+    --leading-title: 1.25; 
 
     /* Spacing */
     --space-2xs: 1px;
@@ -240,6 +258,9 @@
     --font-medium: 500;
     --font-bold: 700;
     --font-extrabold: 900;
+
+   /* Layout */
+    --container-width: 1240px;
 
     /* ================= shadcn/ui bridge (runtime) ================= */
     /* Gives the shadcn variables their real values.
