@@ -1,9 +1,11 @@
+import AboutHeroSection from "@/modules/guest/components/organisms/about/AboutHeroSection";
 import { AboutContactSection } from "@/modules/guest/components/organisms/AboutContactSection";
 
-export default function ContactSection() {
+export default function AboutPage() {
   return (
-    <main className="ds-bg min-h-screen">
+    <div className="flex-1 bg-background">
+      <AboutHeroSection />
       <AboutContactSection />
-    </main>
+    </div>
   );
 }
