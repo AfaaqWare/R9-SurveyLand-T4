@@ -3,4 +3,11 @@ import { NavigationIcon, TrendingUpIcon } from "@/assets/icons/icons"
 export const FEATURES = [
   { key: "location", icon: NavigationIcon },
   { key: "prices", icon: TrendingUpIcon },
-] as const
+] as const;
+
+export const ABOUT_HERO_STATS = [
+  { id: "active-users", value: "+100,000", label: "مستخدم نشط" },
+  { id: "listed-properties", value: "+50,000", label: "عقار مدرج" },
+  { id: "real-estate-agents", value: "+500", label: "وكيل عقاري" },
+  { id: "years-experience", value: "5", label: "سنوات خبرة" },
+] as const;
