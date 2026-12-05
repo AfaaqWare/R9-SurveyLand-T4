@@ -14,7 +14,7 @@
 //   )
 // }
 
-import { MapSearchSection } from "@/modules/guest/components/organisms/home/MapSearchSection"
+import { MapSearchSection } from "@/modules/guest/home/components/organisms/MapSearchSection"
 
 export default function Home() {
   return (
