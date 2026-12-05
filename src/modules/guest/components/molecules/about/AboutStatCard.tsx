@@ -1,10 +1,5 @@
 import { cn } from "@/lib/utils";
-
-export interface AboutStatCardProps {
-  value: string;
-  label: string;
-  className?: string;
-}
+import type { AboutStatCardProps } from "@/modules/guest/types/about.types";
 
 //  About hero statistic card.
 export default function AboutStatCard({

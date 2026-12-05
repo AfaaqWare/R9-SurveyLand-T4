@@ -15,8 +15,9 @@
 	}
 */
 
-import  heroAbout from '@/assets/images/hero-about.jpg'
+import mapPreview from "@/assets/images/تفعيل الموقع.jpg"
+import mapPins from "@/assets/images/Frame 2147223660.jpg"
+import heroImage from "@/assets/images/hero-image.jpg";
+import heroAbout from "@/assets/images/hero-about.jpg"
 
-export{
-	heroAbout
-}
+export { heroImage, mapPreview ,mapPins , heroAbout}

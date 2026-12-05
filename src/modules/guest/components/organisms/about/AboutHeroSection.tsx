@@ -1,13 +1,8 @@
 import Image from "next/image";
 import { heroAbout } from "@/assets/images/images";
 import AboutStatCard from "@/modules/guest/components/molecules/about/AboutStatCard";
+import { ABOUT_HERO_STATS } from "@/shared/utils/data";
 
-const ABOUT_HERO_STATS = [
-  { id: "active-users", value: "+100,000", label: "مستخدم نشط" },
-  { id: "listed-properties", value: "+50,000", label: "عقار مدرج" },
-  { id: "real-estate-agents", value: "+500", label: "وكيل عقاري" },
-  { id: "years-experience", value: "5", label: "سنوات خبرة" },
-] as const;
 
 //About Us hero banner and statistics strip.
 export default function AboutHeroSection() {
