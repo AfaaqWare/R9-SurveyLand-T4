@@ -134,9 +134,14 @@
     --color-text-faqcard: #1e1f24;
     --color-text-dash: #000;
     --color-text-dash-secondary: #000;
+
+    --color-text-description: #6f643d; 
+    
+
     --color-text-title:#1c2638;
     --color-text-description: #5e5d5d;
     --color-text-gold: #6f643d;
+
     --color-error: #ef4444;
 
 
@@ -146,7 +151,7 @@
 
     /* Dashboard */
     --color-stats-teal: #00b7c1;
-    --color-stats-teal-bg: #dbf8fa;
+    --color-stats-teal-bg: #dbf8fa;  
 
     --color-stats-orange: #eda321;
     --color-stats-orange-bg: #fff3d9;
