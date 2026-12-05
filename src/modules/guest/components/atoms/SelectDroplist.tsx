@@ -34,7 +34,7 @@ export default function SelectDroplist({
         suppressHydrationWarning
         value={currentValue}
         onChange={callback}
-        className="w-full h-13 pe-11 ps-9 appearance-none bg-(--gold-light)/80 hover:bg-(--gold-light-hover) focus:bg-(--color-bg-card) text-(--color-text-secondary) focus:text-(--color-text-primary) text-sm font-medium rounded-xl border ds-border-alt focus:ds-border-focus focus:outline-none focus:ring-2 focus:ring-(--gold-normal)/25 ds-transition-fast cursor-pointer"
+        className="w-full h-13 pe-11 ps-9 appearance-none bg-(--gold-light)/80 hover:bg-(--gold-light-hover) focus:ds-bg-card ds-text-secondary focus:ds-text-primary text-sm font-medium rounded-xl border ds-border-alt focus:ds-border-focus focus:outline-none focus:ring-2 focus:ring-(--gold-normal)/25 ds-transition-fast cursor-pointer"
       >
         <option value="">{text}</option>
         {options.map((option) => (
@@ -44,7 +44,7 @@ export default function SelectDroplist({
         ))}
       </select>
       <ChevronDown
-        className="w-4 h-4 text-(--color-text-secondary) absolute inset-s-3.5 pointer-events-none"
+        className="w-4 h-4 ds-text-secondary absolute inset-s-3.5 pointer-events-none"
         strokeWidth={2}
         aria-hidden="true"
       />
