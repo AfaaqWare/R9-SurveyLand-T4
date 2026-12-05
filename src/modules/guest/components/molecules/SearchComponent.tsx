@@ -3,58 +3,13 @@
 import React, { useCallback, useMemo } from "react";
 import { Banknote, Building2, MapPin, Search } from "lucide-react";
 import SelectDroplist from "../atoms/SelectDroplist";
-
-type CategoryId = "buy" | "rent" | "commercial" | "projects";
-
-interface CategoryTab {
-  readonly id: CategoryId;
-  readonly label: string;
-}
-
-interface SearchFilters {
-  category: CategoryId;
-  categoryLabel: string;
-  location: string;
-  type: string;
-  budget: string;
-}
-
-const CATEGORY_TABS: readonly CategoryTab[] = [
-  { id: "buy", label: "شراء" },
-  { id: "rent", label: "إيجار" },
-  { id: "commercial", label: "تجاري وإداري" },
-  { id: "projects", label: "مشروعات جديدة" },
-] as const;
-
-const PROPERTY_TYPES: string[] = [
-  "شقة سكنية",
-  "فيلا مستقلة",
-  "توين هاوس / تاون هاوس",
-  "دوبلكس / بنتهاوس",
-  "مكتب إداري",
-  "محل تجاري",
-];
-
-const BUDGET_RANGES: string[] = [
-  "أقل من ٢ مليون ج.م",
-  "٢ - ٥ مليون ج.م",
-  "٥ - ١٠ مليون ج.م",
-  "١٠ - ٢٠ مليون ج.م",
-  "أكثر من ٢٠ مليون ج.م",
-];
-
-type FilterType = {
-  activeTab: CategoryId;
-  locationQuery: string;
-  propertyType: string;
-  budget: string;
-};
-
-type SearchPropType = {
-  onSearchSubmit?: (filters: SearchFilters) => void;
-  filters: FilterType;
-  setFilters: React.Dispatch<React.SetStateAction<FilterType>>;
-};
+import {
+  BUDGET_RANGES,
+  CATEGORY_TABS,
+  PROPERTY_TYPES,
+  SearchPropType,
+} from "../../types/SearchComponentTypes";
+import { SearchFilters } from "../../types/HeroSectionTypes";
 
 export default function SearchComponent({
   onSearchSubmit,
