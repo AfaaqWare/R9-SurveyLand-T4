@@ -4,7 +4,11 @@ import { useState, useCallback } from "react";
 import Image from "next/image";
 import { heroImage } from "@/assets/images/images";
 import SearchComponent from "../molecules/SearchComponent";
-import { RealEstateHeroProps, FilterType, SearchFilters } from "../../types/types";
+import {
+  FilterType,
+  RealEstateHeroProps,
+  SearchFilters,
+} from "../../types/HeroSectionTypes";
 
 // ============================================================================
 // Main Component
