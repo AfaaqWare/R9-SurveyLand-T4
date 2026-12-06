@@ -1,6 +1,7 @@
 import { getTranslations } from "next-intl/server"
 import { getPageSeo } from "@/core/seo/getPageSeo"
 import { Title } from "@/shared/components/atoms/Title"
+import { FavoritesView } from "@/modules/user/favorites/components/organisms/FavoritesView"
 
 export function generateMetadata() {
   return getPageSeo("favorites", { noIndex: true })
@@ -14,6 +15,7 @@ export default async function FavoritesPage() {
       <Title as="h1" className="sr-only">
         {t("title")}
       </Title>
+      <FavoritesView />
     </main>
   )
 }
