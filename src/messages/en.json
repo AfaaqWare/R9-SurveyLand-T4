@@ -1,5 +1,10 @@
 {
-  "ui-state": {
+  "site": {
+  "meta": {
+    "description": "A real estate platform that connects property seekers with property owners and real estate agents"
+  }
+},
+"ui-state": {
     "empty": {
       "default": "There is no data to display."
     },
