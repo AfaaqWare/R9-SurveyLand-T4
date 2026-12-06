@@ -1,8 +1,14 @@
 import type { ComponentProps } from "react"
 import { cva, type VariantProps } from "class-variance-authority"
 import { cn } from "@/lib/utils"
+import { TextElement } from "@/shared/types/types"
 
-const textVariants = cva("font-medium", {
+type TextProps = ComponentProps<"p"> &
+  VariantProps<typeof textVariants> & {
+    as?: TextElement
+  }
+
+const textVariants = cva("", {
   variants: {
     size: {
       xl: "text-(length:--text-body-xl) leading-[1.3]",
@@ -12,22 +18,20 @@ const textVariants = cva("font-medium", {
       default: "text-(--color-text-description)",
       gold: "text-(--color-text-gold)",
     },
+    weight: {
+      medium: "font-medium",
+      semibold: "font-semibold",
+      bold: "font-bold",
+    },
   },
   defaultVariants: {
     size: "lg",
     tone: "default",
+    weight: "medium",
   },
 })
 
-type TextElement = "p" | "span" | "div"
-
-type TextProps = ComponentProps<"p"> &
-  VariantProps<typeof textVariants> & {
-    as?: TextElement
-  }
-
-function Text({ as: Tag = "p", size, tone, className, ...props }: TextProps) {
-  return <Tag className={cn(textVariants({ size, tone }), className)} {...props} />
+function Text({ as: Tag = "p", size, tone, weight, className, ...props }: TextProps) {
+  return <Tag className={cn(textVariants({ size, tone, weight }), className)} {...props} />
 }
-
 export { Text, textVariants }
