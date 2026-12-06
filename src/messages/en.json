@@ -49,5 +49,11 @@
       "mapAlt": "Map showing the selected location",
       "close": "Close"
     }
-  }
+  },
+  "favorites": {
+  "meta": {
+    "title": "Favorites"
+  },
+  "title": "Favorites"
+}
 }
