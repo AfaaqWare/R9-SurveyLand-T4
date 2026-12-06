@@ -46,6 +46,14 @@
   "meta": {
     "title": "Favorites"
   },
-  "title": "Favorites"
+  "title": "Favorites",
+  "filtersLabel": "Filter by property type",
+  "filters": {
+    "all": "All",
+    "apartment": "Apartments",
+    "villa": "Villas",
+    "office": "Offices"
+  },
+  "count": "<number>{count}</number> results"
 }
 }
