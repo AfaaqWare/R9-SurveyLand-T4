@@ -118,7 +118,8 @@
     --color-bg-disabled: #eff0f3;
     --color-bg-table: #f8f9fb;
     --color-badge-gold-bg: #eadfbb;
-
+    --color-surface-light: var(--blue-light-hover);       
+    --color-surface-light-hover: var(--blue-light-active); 
 
     /* Status Colors */
     --color-success: #16a34a;
@@ -138,8 +139,7 @@
     --color-text-description: #5e5d5d;
     --color-text-gold: #6f643d;
     --color-error: #ef4444;
-
-
+    --color-text-light: var(--blue-light-hover);           
     
 
 
@@ -221,7 +221,8 @@
     --text-xl: clamp(2rem, 1.4rem + 3vw, 3rem);
     --text-body-lg: clamp(1rem, 0.95rem + 0.22vw, 1.125rem);     /* 16 → 18px */
     --text-body-xl: clamp(1.125rem, 1.02rem + 0.44vw, 1.375rem); /* 18 → 22px */
-
+    --text-count: clamp(1.375rem, 1.2rem + 0.6vw, 1.75rem); /* 22 → 28px */
+    
     /* Line Heights */
     --leading-tight: 1.2;
     --leading-dashboard-control: 1.4;
@@ -243,7 +244,7 @@
     --space-3xl: 32px;
     --space-4xl: 36px;
     --space-section: clamp(2.5rem, 1.75rem + 3vw, 4.25rem); /* 40 → 68px */
-    
+
     /* Motion */
     --motion-fast: 150ms;
     --motion-normal: 300ms;

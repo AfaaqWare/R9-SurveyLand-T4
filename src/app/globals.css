@@ -66,6 +66,12 @@
 @utility ds-bg-primary-300 {
   background-color: var(--color-primary-300);
 }
+@utility ds-bg-surface-light {
+  background-color: var(--color-surface-light);
+}
+@utility ds-bg-surface-light-hover {
+  background-color: var(--color-surface-light-hover);
+}
 
 /* ================= Status ================= */
 @utility ds-bg-success {
@@ -166,6 +172,9 @@
 }
 @utility ds-text-role {
   color: var(--color-role);
+}
+@utility ds-text-light {
+  color: var(--color-text-light);
 }
 
 /* ================= Borders ================= */
