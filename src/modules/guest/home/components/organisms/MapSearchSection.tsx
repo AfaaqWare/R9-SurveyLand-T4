@@ -2,8 +2,8 @@ import NextImage from "next/image"
 import { getTranslations } from "next-intl/server"
 import { SectionHeader } from "@/shared/components/molecules/SectionHeader"
 import { mapPins } from "@/assets/images/images"
-import { MapFeatureItem } from "@/modules/guest/components/molecules/home/MapFeatureItem"
-import { MapPreviewDialog } from "@/modules/guest/components/molecules/home/MapPreviewDialog"
+import { MapFeatureItem } from "@/modules/guest/home/components/molucules/MapFeatureItem"
+import { MapPreviewDialog } from "@/modules/guest/home/components/molucules/MapPreviewDialog"
 import { FEATURES } from "@/shared/utils/data"
 
 

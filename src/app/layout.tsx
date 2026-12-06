@@ -3,9 +3,9 @@ import { Cairo, Geist_Mono } from "next/font/google";
 import { NextIntlClientProvider } from "next-intl";
 import { getLocale, getMessages } from "next-intl/server";
 import { DirectionProvider } from "@/shared/components/ui/direction";
-import "./globals.css";
 import Navbar from "@/modules/guest/components/molecules/Navbar";
 import Footer from "@/modules/guest/components/molecules/Footer";
+import "./globals.css";
 
 const cairo = Cairo({
   variable: "--font-cairo",

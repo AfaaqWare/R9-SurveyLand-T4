@@ -1,5 +1,5 @@
 import { cn } from "@/lib/utils";
-import type { AboutStatCardProps } from "@/modules/guest/types/about.types";
+import type { AboutStatCardProps } from "@/modules/guest/types/types.ts";
 
 //  About hero statistic card.
 export default function AboutStatCard({
