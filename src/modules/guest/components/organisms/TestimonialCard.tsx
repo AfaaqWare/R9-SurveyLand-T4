@@ -21,7 +21,7 @@ export default function TestimonialCard() {
             <div>
               <h3>{card.name}</h3>
               {[...Array(card.rating)].map((_, i) => (
-                <i className="fa-solid fa-star text-[#A88B26] text-[12px] "></i>
+                <i key={i} className="fa-solid fa-star text-[#A88B26] text-[12px] "></i>
               ))}
             </div>
           </div>
