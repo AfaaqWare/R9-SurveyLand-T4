@@ -3,20 +3,11 @@
 import React, { useCallback, useMemo } from "react";
 import { Banknote, Building2, MapPin, Search } from "lucide-react";
 import SelectDroplist from "../atoms/SelectDroplist";
-
-type CategoryId = "buy" | "rent" | "commercial" | "projects";
+import { CategoryId, FilterType, SearchFilters } from "../../types/types";
 
 interface CategoryTab {
   readonly id: CategoryId;
   readonly label: string;
-}
-
-interface SearchFilters {
-  category: CategoryId;
-  categoryLabel: string;
-  location: string;
-  type: string;
-  budget: string;
 }
 
 const CATEGORY_TABS: readonly CategoryTab[] = [
@@ -42,13 +33,6 @@ const BUDGET_RANGES: string[] = [
   "١٠ - ٢٠ مليون ج.م",
   "أكثر من ٢٠ مليون ج.م",
 ];
-
-type FilterType = {
-  activeTab: CategoryId;
-  locationQuery: string;
-  propertyType: string;
-  budget: string;
-};
 
 type SearchPropType = {
   onSearchSubmit?: (filters: SearchFilters) => void;

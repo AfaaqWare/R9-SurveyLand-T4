@@ -4,34 +4,7 @@ import { useState, useCallback } from "react";
 import Image from "next/image";
 import { heroImage } from "@/assets/images/images";
 import SearchComponent from "../molecules/SearchComponent";
-
-// ============================================================================
-// Types & Interfaces
-// ============================================================================
-
-type CategoryId = "buy" | "rent" | "commercial" | "projects";
-
-interface SearchFilters {
-  category: CategoryId;
-  categoryLabel: string;
-  location: string;
-  type: string;
-  budget: string;
-}
-
-interface RealEstateHeroProps {
-  /** Optional callback for parent integration or Next.js router navigation */
-  onSearchSubmit?: (filters: SearchFilters) => void;
-  /** Optional override for the hero background image */
-  heroImageUrl?: string;
-}
-
-type FilterType = {
-  activeTab: CategoryId;
-  locationQuery: string;
-  propertyType: string;
-  budget: string;
-};
+import { RealEstateHeroProps, FilterType, SearchFilters } from "../../types/types";
 
 // ============================================================================
 // Main Component
