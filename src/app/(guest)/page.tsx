@@ -1,13 +1,14 @@
 
 import ReviewSection from "@/modules/guest/components/organisms/ReviewSection";
 import TestimonialCard from "@/modules/guest/components/organisms/TestimonialCard";
-import React from "react";
+import { MapSearchSection } from "@/modules/guest/home/components/organisms/MapSearchSection"
 
-export default function () {
+export default function Home() {
   return (
-    <>
+    <main>
+      <MapSearchSection />
       <ReviewSection />
       <TestimonialCard />
-    </>
-  );
+    </main>
+  )
 }
