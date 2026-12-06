@@ -242,7 +242,8 @@
     --space-2xl: 28px;
     --space-3xl: 32px;
     --space-4xl: 36px;
-
+    --space-section: clamp(2.5rem, 1.75rem + 3vw, 4.25rem); /* 40 → 68px */
+    
     /* Motion */
     --motion-fast: 150ms;
     --motion-normal: 300ms;
