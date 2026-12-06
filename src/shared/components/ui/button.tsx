@@ -20,7 +20,7 @@ const buttonVariants = cva(
         "gold-outline":
           "border-primary bg-background text-(--color-text-title) hover:bg-primary aria-expanded:bg-primary",
         chip:
-          "border-[0.5px] ds-bg-surface-light text-secondary hover:ds-bg-surface-light-hover aria-pressed:border-primary aria-pressed:bg-secondary aria-pressed:ds-text-light aria-pressed:hover:bg-secondary",
+          "border-[0.5px] ds-bg-surface-light text-secondary hover:ds-bg-surface-light-hover hover:ds-text-light  aria-pressed:border-primary aria-pressed:bg-secondary aria-pressed:ds-text-light aria-pressed:hover:bg-secondary",
       },
       size: {
         default:

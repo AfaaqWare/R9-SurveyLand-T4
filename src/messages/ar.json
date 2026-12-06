@@ -54,6 +54,14 @@
   "meta": {
     "title": "المفضلة"
   },
-  "title": "المفضلة"
+  "title": "المفضلة",
+  "filtersLabel": "تصفية حسب نوع العقار",
+  "filters": {
+    "all": "الكل",
+    "apartment": "شقق",
+    "villa": "فيلل",
+    "office": "مكاتب"
+  },
+  "count": "<number>{count}</number> من نتائج البحث"
 }
 }

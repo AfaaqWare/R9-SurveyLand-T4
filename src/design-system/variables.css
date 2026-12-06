@@ -118,8 +118,8 @@
     --color-bg-disabled: #eff0f3;
     --color-bg-table: #f8f9fb;
     --color-badge-gold-bg: #eadfbb;
-    --color-surface-light: var(--blue-light-hover);       
-    --color-surface-light-hover: var(--blue-light-active); 
+    --color-surface-light: #E0E2E7;       
+    --color-surface-light-hover: var(--blue-normal ); 
 
     /* Status Colors */
     --color-success: #16a34a;
