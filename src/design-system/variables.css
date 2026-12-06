@@ -95,6 +95,8 @@
     --gold-dark-active: #534b2e;
     --gold-darker: #413a24;
 
+    /* White */
+    --white-alt:#E0E2E7;
 
     /* Brand Colors */
     --color-primary: var(--gold-normal);

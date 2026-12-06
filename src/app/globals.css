@@ -38,6 +38,7 @@
   background-color: var(--color-secondary);
 }
 
+
 /* ================= Background ================= */
 @utility ds-bg {
   background-color: var(--color-bg);
@@ -168,8 +169,15 @@
   color: var(--color-role);
 }
 @utility ds-text-description {
-  color: var(--color-text-description);
+  color: var(--color-text-description); 
 }
+@utility ds-text-header {
+  color: var(--color-text-dash); 
+}
+@utility ds-text-white-alt {
+  color: var(--white-alt); 
+}
+
 
 /* ================= Borders ================= */
 @utility ds-border {
