@@ -14,7 +14,7 @@ function MapFeatureItem({ icon, title, description }: MapFeatureItemProps) {
     <li className="flex items-start gap-(--space-md)">
       <Icon icon={icon} variant="filled" />
       <div className="flex flex-col gap-(--space-sm)">
-        <Title as="h3" size="sm">
+        <Title as="h3" size="xs">
           {title}
         </Title>
         <Text tone="gold">{description}</Text>
