@@ -135,6 +135,12 @@
 @utility ds-bg-status-closed {
   background-color: var(--color-status-closed);
 }
+@utility ds-bg-property-card {
+  background-color: var(--color-bg-property-card);
+}
+@utility ds-bg-done {
+  background-color: var(--color-done);
+}
 
 /* ================= Text ================= */
 @utility ds-text-primary {
@@ -176,6 +182,10 @@
 @utility ds-text-light {
   color: var(--color-text-light);
 }
+@utility ds-text-error-notification {
+  color: var(--color-error-notification);
+}
+
 
 /* ================= Borders ================= */
 @utility ds-border {
@@ -218,6 +228,9 @@
 }
 @utility ds-shadow-faq-card {
   box-shadow: var(--shadow-faq-card);
+}
+@utility ds-shadow-verified-badge {
+  box-shadow: var(--shadow-verified-badge);
 }
 
 /* ================= Focus & motion ================= */
