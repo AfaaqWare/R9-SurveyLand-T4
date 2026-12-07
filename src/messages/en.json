@@ -63,5 +63,15 @@
     "office": "Offices"
   },
   "count": "<number>{count}</number> results"
+ 
+},
+ "propertyCard": {
+  "verified": "Verified",
+  "favorite": "Save {title} to favorites",
+  "price": "{period, select, yearly {EGP {amount} / year} monthly {EGP {amount} / month} other {EGP {amount}}}",
+  "bedrooms": "{count, plural, one {# room} other {# rooms}}",
+  "bathrooms": "{count, plural, one {# bath} other {# baths}}",
+  "area": "{value} m²",
+  "specsLabel": "Property details"
 }
 }
