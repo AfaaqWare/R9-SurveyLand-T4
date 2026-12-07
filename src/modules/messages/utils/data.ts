@@ -1,4 +1,4 @@
-import type { Conversation } from "../../types/types";
+import type { Conversation } from "../types/types";
 
 export const INITIAL_CONVERSATIONS: Conversation[] = [
   {
