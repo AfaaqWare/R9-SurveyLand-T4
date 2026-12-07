@@ -66,6 +66,9 @@
 @utility ds-bg-primary-300 {
   background-color: var(--color-primary-300);
 }
+@utility ds-bg-blue-light {
+  background-color: var(--blue-light-hover);
+}
 
 /* ================= Status ================= */
 @utility ds-bg-success {
@@ -93,6 +96,15 @@
 }
 @utility ds-bg-stats-orange-soft {
   background-color: var(--color-stats-orange-bg);
+}
+@utility ds-bg-stats-gold-normal{
+  background-color: var(--gold-normal);
+}
+@utility ds-bg-stats-gold-glass{
+  background-color: var(--gold-glass);
+}
+@utility ds-bg-stats-gold-light{
+  background-color: var(--gold-light-active);
 }
 @utility ds-bg-stats-green {
   background-color: var(--color-stats-green);
@@ -143,6 +155,9 @@
 @utility ds-text-faqcard {
   color: var(--color-text-faqcard);
 }
+@utility ds-text-description {
+  color: var(--color-text-description);
+}
 @utility ds-text-dash {
   color: var(--color-text-dash);
 }
@@ -166,6 +181,9 @@
 }
 @utility ds-text-role {
   color: var(--color-role);
+}
+@utility ds-text-gold-solid {
+  color: var(--gold-solid);
 }
 
 /* ================= Borders ================= */
@@ -192,6 +210,9 @@
 }
 @utility ds-border-error {
   border-color: var(--color-error);
+}
+@utility ds-border-gold-normal {
+  border-color: var(--gold-normal);
 }
 
 /* ================= Shadows ================= */
