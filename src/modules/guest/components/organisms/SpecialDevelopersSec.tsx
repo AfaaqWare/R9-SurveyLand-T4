@@ -2,7 +2,7 @@ import Image from 'next/image';
 import { SectionHeading } from '../molecules/sectionHeading';
 import { marqueItems } from '@/assets/images/images';
 
-export function SpecialDevelpoersSec() {
+export function SpecialDevelopersSec() {
   return (
     <section className="flex flex-col py-12 px-4 bg-background w-full overflow-hidden">
       <SectionHeading

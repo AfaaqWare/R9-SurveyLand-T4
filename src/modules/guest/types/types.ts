@@ -30,6 +30,17 @@ export interface AboutStatCardProps {
   className?: string;
 }
 
+export type SearchPropType = {
+  onSearchSubmit?: (filters: SearchFilters) => void;
+  filters: FilterType;
+  setFilters: React.Dispatch<React.SetStateAction<FilterType>>;
+};
+
+export interface CategoryTab {
+  readonly id: CategoryId;
+  readonly label: string;
+}
+
 // Terms and Conditions page types
 export interface TermItem {
   id: string;
