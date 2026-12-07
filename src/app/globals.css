@@ -212,6 +212,9 @@
 @utility ds-border-error {
   border-color: var(--color-error);
 }
+@utility ds-border-empty-state {
+  border-color: var(--border-color-empty-state);
+}
 
 /* ================= Shadows ================= */
 @utility ds-shadow-sm {
