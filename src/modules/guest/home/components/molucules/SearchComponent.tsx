@@ -2,14 +2,13 @@
 
 import React, { useCallback, useMemo } from "react";
 import { Banknote, Building2, MapPin, Search } from "lucide-react";
-import SelectDroplist from "../atoms/SelectDroplist";
-import { SearchPropType } from "../../types/SearchComponentTypes";
+import SelectDroplist from "../../../components/atoms/SelectDroplist";
 import {
   BUDGET_RANGES,
   CATEGORY_TABS,
   PROPERTY_TYPES,
-} from "../../utils/data";
-import { SearchFilters } from "../../types/HeroSectionTypes";
+} from "../../../utils/data";
+import { SearchFilters, SearchPropType } from "../../../types/types";
 
 export default function SearchComponent({
   onSearchSubmit,
