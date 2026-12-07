@@ -69,7 +69,8 @@ function PropertyCard({
         </Badge>
       </div>
 
-      <CardContent className="mt-(--space-md) flex flex-col gap-(--space-md) p-(--space-xl)">
+            <CardContent className="mt-(--space-md) flex flex-col gap-(--space-md) p-(--space-lg) px-(--space-md)">
+
         <Title as="h2" size="sm" className="line-clamp-1">
           <Link
             href={href}
@@ -84,7 +85,7 @@ function PropertyCard({
           {location.area}
         </Text>
 
-        <ul aria-label={t("specsLabel")} className="flex flex-wrap items-center gap-(--space-spec-gap)">
+        <ul aria-label={t("specsLabel")} className="flex flex-wrap items-center gap-3">
           <PropertySpec icon={BathIcon} label={t("bathrooms", { count: bathrooms })} />
           <PropertySpec icon={BedIcon} label={t("bedrooms", { count: bedrooms })} />
           <PropertySpec icon={AreaIcon} label={t("area", { value: formatNumber(areaSqm, locale) })} />
