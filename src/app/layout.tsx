@@ -49,8 +49,8 @@ export default async function RootLayout({ children }: LayoutProps<"/">) {
       className={`${cairo.variable} ${geistMono.variable} h-full antialiased`}
     >
       <body className="min-h-full flex flex-col">
-        <Navbar />
         <NextIntlClientProvider locale={locale} messages={messages}>
+          <Navbar />
           <DirectionProvider direction={direction}>
             {children}
           </DirectionProvider>
