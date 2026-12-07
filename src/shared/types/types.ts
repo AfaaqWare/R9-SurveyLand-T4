@@ -1,3 +1,4 @@
+import type { ReactNode } from "react"
 
 export type TextElement = "p" | "span" | "div"
 
@@ -35,4 +36,17 @@ export type PropertyCardProps = Omit<ComponentProps<"div">, "children"| "propert
 export type PropertySpecProps = {
   icon: ComponentType<SVGProps<SVGSVGElement>>
   label: string
+}
+
+
+// EmptyState
+export type EmptyStateVariant = "default" | "bordered"
+
+export type EmptyStateProps = {
+  variant?: EmptyStateVariant
+  icon?: ComponentType<SVGProps<SVGSVGElement>>
+  title?: string
+  message?: string
+  action?: ReactNode
+  className?: string
 }
