@@ -121,6 +121,12 @@
     --color-surface-light: #E0E2E7;       
     --color-surface-light-hover: var(--blue-normal ); 
 
+    --color-bg-property-card: var(--gold-light-hover);    
+    --color-done: #0b8f1a;                                
+    --color-error-notification: #be2121;                   
+   
+
+
     /* Status Colors */
     --color-success: #16a34a;
     --color-success-bg: #d1fae5;
@@ -180,6 +186,7 @@
     --radius-2xl: 24px;
     --radius-3xl: 28px;
     --radius-4xl: 32px;
+    --radius-card: 14px;                                 
 
     /* Shadows */
     --shadow-sm: 0 1px 3px rgba(233, 227, 227, 0.31);
@@ -188,6 +195,7 @@
     --shadow-faq-card: 0 var(--space-sm) var(--space-sm) rgba(0, 0, 8, 0.08);
     --shadow-card: 0 8px 32px rgba(0, 0, 0, 0.15), 0 2px 8px rgba(0, 0, 0, 0.08);
     --shadow-badge: 0 4px 4px rgba(0, 0, 0, 0.1);
+    --shadow-verified-badge: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -4px rgba(0, 0, 0, 0.1);
 
     /* Interaction States */
     --state-hover-opacity: 0.9;
@@ -244,7 +252,7 @@
     --space-3xl: 32px;
     --space-4xl: 36px;
     --space-section: clamp(2.5rem, 1.75rem + 3vw, 4.25rem); /* 40 → 68px */
-
+    
     /* Motion */
     --motion-fast: 150ms;
     --motion-normal: 300ms;
