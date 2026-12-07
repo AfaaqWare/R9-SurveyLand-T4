@@ -9,10 +9,15 @@ const iconVariants = cva("inline-flex shrink-0 items-center justify-center", {
       filled:
         "size-9 rounded-(--radius-control) bg-primary text-(--color-text-title)",
       outline: "size-12 border border-primary text-primary",
+      
     },
     size: {
       md: "[&>svg]:size-5",
       lg: "[&>svg]:size-6",
+    },
+     tone: {
+      inherit: "",
+      gold: "text-(--color-text-gold)",
     },
   },
   defaultVariants: {
