@@ -13,10 +13,12 @@ const textVariants = cva("", {
     size: {
       xl: "text-(length:--text-body-xl) leading-[1.3]",
       lg: "text-(length:--text-body-lg) leading-[1.42]",
+       md: "text-(length:--text-base) leading-[1.6]",
     },
     tone: {
       default: "text-(--color-text-description)",
       gold: "text-(--color-text-gold)",
+       title: "text-(--color-text-title)",
     },
     weight: {
       medium: "font-medium",
