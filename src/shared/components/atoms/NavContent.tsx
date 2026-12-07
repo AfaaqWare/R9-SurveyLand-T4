@@ -1,4 +1,4 @@
-import NavData from "../../utils/data";
+import NavData from "@/shared/utils/data";
 
 function NavContent() {
   return (
