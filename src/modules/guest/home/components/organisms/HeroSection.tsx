@@ -3,7 +3,7 @@
 import { useState, useCallback } from "react";
 import Image from "next/image";
 import { heroImage } from "@/assets/images/images";
-import SearchComponent from "../molucules/SearchComponent";
+import SearchComponent from "../molecules/SearchComponent";
 import {
   FilterType,
   RealEstateHeroProps,
