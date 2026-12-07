@@ -32,7 +32,7 @@ function PropertyCard({
   className,
   ...props
 }: PropertyCardProps) {
-  const t = useTranslations("propertyCard")
+  const t = useTranslations("properties.propertyCard")
   const locale = useLocale()
   const { id, title, imageUrl, location, price, pricePeriod, bedrooms, bathrooms, areaSqm, isVerified, isFavorite } =
     property

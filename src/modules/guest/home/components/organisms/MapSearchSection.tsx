@@ -9,7 +9,7 @@ import { FEATURES } from "@/shared/utils/data"
 const TITLE_ID = "map-section-title"
 
 async function MapSearchSection() {
-  const t = await getTranslations("home.mapSection")
+  const t = await getTranslations("guest.home.mapSection")
 
   return (
     <section aria-labelledby={TITLE_ID} className="bg-background">
