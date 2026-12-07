@@ -66,6 +66,12 @@
 @utility ds-bg-primary-300 {
   background-color: var(--color-primary-300);
 }
+@utility ds-bg-surface-light {
+  background-color: var(--color-surface-light);
+}
+@utility ds-bg-surface-light-hover {
+  background-color: var(--color-surface-light-hover);
+}
 
 /* ================= Status ================= */
 @utility ds-bg-success {
@@ -129,6 +135,12 @@
 @utility ds-bg-status-closed {
   background-color: var(--color-status-closed);
 }
+@utility ds-bg-property-card {
+  background-color: var(--color-bg-property-card);
+}
+@utility ds-bg-done {
+  background-color: var(--color-done);
+}
 
 /* ================= Text ================= */
 @utility ds-text-primary {
@@ -167,6 +179,13 @@
 @utility ds-text-role {
   color: var(--color-role);
 }
+@utility ds-text-light {
+  color: var(--color-text-light);
+}
+@utility ds-text-error-notification {
+  color: var(--color-error-notification);
+}
+
 
 /* ================= Borders ================= */
 @utility ds-border {
@@ -193,6 +212,9 @@
 @utility ds-border-error {
   border-color: var(--color-error);
 }
+@utility ds-border-empty-state {
+  border-color: var(--border-color-empty-state);
+}
 
 /* ================= Shadows ================= */
 @utility ds-shadow-sm {
@@ -209,6 +231,9 @@
 }
 @utility ds-shadow-faq-card {
   box-shadow: var(--shadow-faq-card);
+}
+@utility ds-shadow-verified-badge {
+  box-shadow: var(--shadow-verified-badge);
 }
 
 /* ================= Focus & motion ================= */

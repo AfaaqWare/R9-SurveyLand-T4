@@ -1,5 +1,10 @@
 {
-  "ui-state": {
+  "site": {
+  "meta": {
+    "description": "A real estate platform that connects property seekers with property owners and real estate agents"
+  }
+},
+"ui-state": {
     "empty": {
       "default": "There is no data to display."
     },
@@ -49,5 +54,35 @@
       "mapAlt": "Map showing the selected location",
       "close": "Close"
     }
+  },
+  "favorites": {
+  "meta": {
+    "title": "Favorites"
+  },
+  "title": "Favorites",
+  "filtersLabel": "Filter by property type",
+  "filters": {
+    "all": "All",
+    "apartment": "Apartments",
+    "villa": "Villas",
+    "office": "Offices"
+  },
+  "count": "<number>{count}</number> results",
+    "noResults": "No results found",
+  "empty": {
+    "title": "No saved properties yet",
+    "description": "Save the properties you like to find them again easily.",
+    "cta": "Browse properties"
   }
+ 
+},
+ "propertyCard": {
+  "verified": "Verified",
+  "favorite": "Save {title} to favorites",
+  "price": "{period, select, yearly {EGP {amount} / year} monthly {EGP {amount} / month} other {EGP {amount}}}",
+  "bedrooms": "{count, plural, one {# room} other {# rooms}}",
+  "bathrooms": "{count, plural, one {# bath} other {# baths}}",
+  "area": "{value} m²",
+  "specsLabel": "Property details"
+}
 }
