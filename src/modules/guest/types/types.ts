@@ -42,11 +42,19 @@ export interface CategoryTab {
 }
 
 // Terms and Conditions page types
+export type TermKey =
+  | "acceptance"
+  | "serviceNature"
+  | "userAccount"
+  | "intellectualProperty"
+  | "acceptableUse"
+  | "disclaimer"
+  | "governingLaw"
+  | "updates";
+
 export interface TermItem {
-  id: string;
+  key: TermKey;
   number: string;
-  title: string;
-  description: string;
 }
 
 export interface TermCardProps {
