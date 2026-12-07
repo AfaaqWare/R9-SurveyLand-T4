@@ -25,7 +25,7 @@ export type Property = {
 }
 
 // PropertyCard
-export type PropertyCardProps = Omit<ComponentProps<"div">, "children"> & {
+export type PropertyCardProps = Omit<ComponentProps<"div">, "children"| "property"> & {
   property: Property
   href: string
   onFavoriteToggle?: (propertyId: string) => void
