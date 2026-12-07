@@ -29,3 +29,30 @@ export interface AboutStatCardProps {
   label: string;
   className?: string;
 }
+
+// Terms and Conditions page types
+export interface TermItem {
+  id: string;
+  number: string;
+  title: string;
+  description: string;
+}
+
+export interface TermCardProps {
+  number: string;
+  title: string;
+  description: string;
+  className?: string;
+}
+
+export interface TermsIntroNoticeProps {
+  text: string;
+  className?: string;
+}
+
+export interface TermsLegalCtaProps {
+  title: string;
+  subtitle: string;
+  buttonLabel: string;
+  className?: string;
+}
