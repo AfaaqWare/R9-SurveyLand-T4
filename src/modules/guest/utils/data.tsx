@@ -1,12 +1,25 @@
-import { NavItem } from "../types/types";
+import { CategoryTab } from "../types/SearchComponentTypes";
 
-const NavData: NavItem[] = [
-  { id: 1, title: "الرئيسية", link: "/" },
-  { id: 2, title: "عقارات", link: "/properties" },
-  { id: 3, title: "مشاريع", link: "/projects" },
-  { id: 4, title: "تواصل معنا", link: "/contact" },
-  { id: 5, title: "تعرف علينا", link: "/about" },
-  { id: 6, title: "حجز موعد", link: "/booking" },
+export const CATEGORY_TABS: readonly CategoryTab[] = [
+  { id: "buy", label: "شراء" },
+  { id: "rent", label: "إيجار" },
+  { id: "commercial", label: "تجاري وإداري" },
+  { id: "projects", label: "مشروعات جديدة" },
+] as const;
+
+export const PROPERTY_TYPES: string[] = [
+  "شقة سكنية",
+  "فيلا مستقلة",
+  "توين هاوس / تاون هاوس",
+  "دوبلكس / بنتهاوس",
+  "مكتب إداري",
+  "محل تجاري",
 ];
 
-export default NavData;
+export const BUDGET_RANGES: string[] = [
+  "أقل من ٢ مليون ج.م",
+  "٢ - ٥ مليون ج.م",
+  "٥ - ١٠ مليون ج.م",
+  "١٠ - ٢٠ مليون ج.م",
+  "أكثر من ٢٠ مليون ج.م",
+];

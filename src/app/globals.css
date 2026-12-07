@@ -234,3 +234,14 @@
   transition-duration: var(--motion-fast);
   transition-timing-function: var(--ease-out);
 }
+@keyframes marquee{
+  from {
+    transform: translate(0);
+  }
+  to {
+    transform: translate(-50%);
+  }
+}
+@utility ds-animate-marquee {
+  animation: marquee 8s linear infinite;
+}

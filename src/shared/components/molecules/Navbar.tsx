@@ -1,7 +1,7 @@
 import React from "react";
-import NavLogo from "../atoms/NavLogo";
-import Login from "../atoms/Login";
-import NavContent from "../atoms/NavContent";
+import NavLogo from "../../../modules/guest/components/atoms/NavLogo";
+import Login from "../../../modules/guest/components/atoms/Login";
+import NavContent from "../../../modules/guest/components/atoms/NavContent";
 
 function Navbar() {
   return (

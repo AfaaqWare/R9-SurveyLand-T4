@@ -1,12 +1,16 @@
+
+import { MapSearchSection } from "@/modules/guest/components/organisms/home/MapSearchSection"
+import {SpecialDevelpoersSec}  from "@/modules/guest/components/organisms/SpecialDevelpoersSec"
+import ReviewSection from "@/modules/guest/components/organisms/ReviewSection";
+import TestimonialCard from "@/modules/guest/components/organisms/TestimonialCard";
+
 export default function Home() {
   return (
-    <div className="flex flex-1 items-center justify-center bg-background px-6 text-center text-foreground">
-			<p className="text-2xl font-medium">Hi Team 👋
-				<br />
-				This is the
-				<span className="underline">Aqar Road</span>
-				Project
-			</p>
-    </div>
+    <main>
+      <MapSearchSection />
+  	  <SpecialDevelpoersSec />	
+      <ReviewSection />
+      <TestimonialCard />
+    </main>
   )
 }
