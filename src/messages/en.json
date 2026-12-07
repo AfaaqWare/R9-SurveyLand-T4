@@ -54,7 +54,13 @@
     "villa": "Villas",
     "office": "Offices"
   },
-  "count": "<number>{count}</number> results"
+  "count": "<number>{count}</number> results",
+    "noResults": "No results found",
+  "empty": {
+    "title": "No saved properties yet",
+    "description": "Save the properties you like to find them again easily.",
+    "cta": "Browse properties"
+  }
  
 },
  "propertyCard": {

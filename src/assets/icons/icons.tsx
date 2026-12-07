@@ -8,4 +8,5 @@ export {
   Bath as BathIcon,
   BedDouble as BedIcon,
   VectorSquare as AreaIcon,
+  SearchAlert as SearchAlertIcon,
 } from "lucide-react"

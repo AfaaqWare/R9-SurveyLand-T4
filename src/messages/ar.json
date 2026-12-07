@@ -54,7 +54,13 @@
     "villa": "فيلل",
     "office": "مكاتب"
   },
-  "count": "<number>{count}</number> من نتائج البحث"
+  "count": "<number>{count}</number> من نتائج البحث",
+    "noResults": "لا يوجد نتائج",
+  "empty": {
+    "title": "لا توجد عقارات محفوظة",
+    "description": "ابدأ بإضافة العقارات التي تعجبك إلى المفضلة للرجوع إليها بسهولة.",
+    "cta": "تصفح العقارات"
+  }
  
 }, "propertyCard": {
   "verified": "موثوق",
