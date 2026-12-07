@@ -9,7 +9,6 @@ import {
   PROPERTY_TYPES,
 } from "../../../utils/data";
 import { SearchFilters, SearchPropType } from "../../../types/types";
-// import { SearchFilters } from "../../types/HeroSectionTypes";
 
 export default function SearchComponent({
   onSearchSubmit,
