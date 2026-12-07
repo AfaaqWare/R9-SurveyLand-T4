@@ -3,12 +3,12 @@
 import { useState, useCallback } from "react";
 import Image from "next/image";
 import { heroImage } from "@/assets/images/images";
-import SearchComponent from "../molecules/SearchComponent";
+import SearchComponent from "../molucules/SearchComponent";
 import {
   FilterType,
   RealEstateHeroProps,
   SearchFilters,
-} from "../../types/HeroSectionTypes";
+} from "../../../types/types";
 
 // ============================================================================
 // Main Component

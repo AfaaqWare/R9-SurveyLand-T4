@@ -2,7 +2,7 @@ import { MapSearchSection } from "@/modules/guest/home/components/organisms/MapS
 import { SpecialDevelpoersSec } from "@/modules/guest/components/organisms/SpecialDevelpoersSec";
 import ReviewSection from "@/modules/guest/components/organisms/ReviewSection";
 import TestimonialCard from "@/modules/guest/components/organisms/TestimonialCard";
-import HeroSection from "@/modules/guest/components/organisms/HeroSection";
+import HeroSection from "@/modules/guest/home/components/organisms/HeroSection";
 
 export default function Home() {
   return (
