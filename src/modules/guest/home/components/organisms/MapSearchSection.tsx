@@ -2,10 +2,9 @@ import NextImage from "next/image"
 import { getTranslations } from "next-intl/server"
 import { SectionHeader } from "@/shared/components/molecules/SectionHeader"
 import { mapPins } from "@/assets/images/images"
-import { MapFeatureItem } from "@/modules/guest/home/components/molucules/MapFeatureItem"
-import { MapPreviewDialog } from "@/modules/guest/home/components/molucules/MapPreviewDialog"
+import { MapFeatureItem } from "@/modules/guest/home/components/molecules/MapFeatureItem"
+import { MapPreviewDialog } from "@/modules/guest/home/components/molecules/MapPreviewDialog"
 import { FEATURES } from "@/shared/utils/data"
-
 
 const TITLE_ID = "map-section-title"
 

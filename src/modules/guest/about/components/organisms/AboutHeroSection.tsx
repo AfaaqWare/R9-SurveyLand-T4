@@ -1,6 +1,6 @@
 import Image from "next/image";
 import { heroAbout } from "@/assets/images/images";
-import AboutStatCard from "@/modules/guest/about/components/molucules/AboutStatCard";
+import AboutStatCard from "@/modules/guest/about/components/molecules/AboutStatCard";
 import { ABOUT_HERO_STATS } from "@/shared/utils/data";
 
 
