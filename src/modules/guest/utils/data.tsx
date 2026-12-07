@@ -1,4 +1,4 @@
-import { CategoryTab } from "../types/SearchComponentTypes";
+import { CategoryTab } from "../types/types";
 
 export const CATEGORY_TABS: readonly CategoryTab[] = [
   { id: "buy", label: "شراء" },
