@@ -1,4 +1,7 @@
-import type { PropertyType } from "@/shared/types/types"
+import type {Property, PropertyType } from "@/shared/types/types"
+
+// Favorites page
+export type FavoritesFilter = "all" | PropertyType
 
 // FilterChips
 export type FilterOption<T extends string> = {
@@ -14,11 +17,22 @@ export type FilterChipsProps<T extends string> = {
   className?: string
 }
 
-// Favorites page
-export type FavoritesFilter = "all" | PropertyType
+
 
 export type FavoritesToolbarProps = {
   filter: FavoritesFilter
   onFilterChange: (filter: FavoritesFilter) => void
   count: number
+}
+
+// FavoritesGrid
+export type FavoritesGridProps = {
+  properties: Property[]
+  onRemove: (propertyId: string) => void
+}
+
+// useFavorites
+export type UseFavoritesResult = {
+  favorites: Property[]
+  remove: (propertyId: string) => void
 }
