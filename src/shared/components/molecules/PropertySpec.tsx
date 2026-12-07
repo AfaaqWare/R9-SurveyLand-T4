@@ -5,7 +5,7 @@ import type {  PropertySpecProps } from "@/shared/types/types"
 export function PropertySpec({ icon, label }: PropertySpecProps) {
   return (
     <li className="flex items-center gap-(--space-xs)">
-      <Icon icon={icon} size="lg" tone="gold" />
+      <Icon icon={icon} size="md"  className="text-(--color-text-gold)" />
       <Text as="span" size="md" tone="title" weight="semibold">
         {label}
       </Text>

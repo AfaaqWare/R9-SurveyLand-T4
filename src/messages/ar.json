@@ -74,9 +74,9 @@
   "verified": "موثوق",
   "favorite": "حفظ {title} في المفضلة",
   "price": "{period, select, yearly {{amount} ج.م / سنوي} monthly {{amount} ج.م / شهري} other {{amount} ج.م}}",
-  "bedrooms": "{count, plural, one {غرفة} two {غرفتان} few {# غرف} other {# غرفة}}",
+  "bedrooms": "{count, plural, one  {غرفة} two {غرفتان} few {# غرف} other {# غرفة}}",
   "bathrooms": "{count, plural, one {حمام} two {حمامان} few {# حمامات} other {# حمام}}",
-  "area": "{value} م²",
+  "area": "{value}م²",
   "specsLabel": "مواصفات العقار"
 }
 }

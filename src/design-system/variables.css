@@ -120,7 +120,7 @@
     --color-badge-gold-bg: #eadfbb;
     --color-surface-light: #E0E2E7;       
     --color-surface-light-hover: var(--blue-normal ); 
-
+    --color-bg-secondary:#fffdf7;
     --color-bg-property-card: var(--gold-light-hover);    
     --color-done: #0b8f1a;                                
     --color-error-notification: #be2121;                   
