@@ -16,6 +16,11 @@
       "backHome": "العودة إلى الصفحة الرئيسية"
     }
   },
+  "locale-switcher": {
+    "ar": "العربية",
+    "en": "English",
+    "switchTo": "التبديل إلى {language}"
+  },
   "about": {
     "contactSection": {
       "title": "هل أنت مستعد تبدأ رحلتك العقارية؟",

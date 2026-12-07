@@ -16,6 +16,11 @@
       "backHome": "Back to home"
     }
   },
+  "locale-switcher": {
+    "ar": "العربية",
+    "en": "English",
+    "switchTo": "Switch to {language}"
+  },
   "about": {
     "contactSection": {
       "title": "Are you ready to start your real estate journey?",
