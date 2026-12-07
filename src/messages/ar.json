@@ -21,6 +21,19 @@
       "backHome": "العودة إلى الصفحة الرئيسية"
     }
   },
+  "locale-switcher": {
+    "ar": "العربية",
+    "en": "English",
+    "switchTo": "التبديل إلى {language}"
+  },
+  "about": {
+    "contactSection": {
+      "title": "هل أنت مستعد تبدأ رحلتك العقارية؟",
+      "description": "انضم لآلاف الباحثين والمعلنين على عقار رود اليوم",
+      "addProperty": "أضف عقارك مجاناً",
+      "contactUs": "تواصل معنا"
+    }
+  },
     "home": {
     "mapSection": {
       "badge": "جديد وحصري",

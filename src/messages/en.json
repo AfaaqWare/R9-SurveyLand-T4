@@ -21,6 +21,19 @@
       "backHome": "Back to home"
     }
   },
+  "locale-switcher": {
+    "ar": "العربية",
+    "en": "English",
+    "switchTo": "Switch to {language}"
+  },
+  "about": {
+    "contactSection": {
+      "title": "Are you ready to start your real estate journey?",
+      "description": "Join thousands of seekers and advertisers on Aqar Road today",
+      "addProperty": "Add your property for free",
+      "contactUs": "Contact us"
+    }
+  },
     "home": {
     "mapSection": {
       "badge": "New & exclusive",
