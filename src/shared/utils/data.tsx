@@ -1,4 +1,5 @@
-import { NavigationIcon, TrendingUpIcon } from "@/assets/icons/icons"
+import { NavigationIcon, TrendingUpIcon } from "@/assets/icons/icons";
+import { UserProfileSummary } from "../types/types";
 
 export const FEATURES = [
   { key: "location", icon: NavigationIcon },
@@ -11,3 +12,15 @@ export const ABOUT_HERO_STATS = [
   { id: "real-estate-agents", value: "+500", label: "وكيل عقاري" },
   { id: "years-experience", value: "5", label: "سنوات خبرة" },
 ] as const;
+
+export const CURRENT_USER_PROFILE: UserProfileSummary = {
+  name: "محمد عبدالله العمري",
+  initial: "م",
+  verifiedLabel: "حساب موثق",
+  avatarUrl: "/images/mock/user-avatar.jpg",
+};
+
+export const INITIAL_UNREAD_COUNTS = {
+  messages: 4,
+  notifications: 3,
+} as const;
