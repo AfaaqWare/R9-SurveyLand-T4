@@ -1,4 +1,9 @@
 {
+  "site": {
+    "meta": {
+      "description": "A real estate platform that connects property seekers with property owners and real estate agents"
+    }
+  },
   "ui-state": {
     "empty": {
       "default": "There is no data to display."
@@ -16,43 +21,89 @@
       "backHome": "Back to home"
     }
   },
+  "locale-switcher": {
+    "ar": "العربية",
+    "en": "English",
+    "switchTo": "Switch to {language}"
+  },
+  "guest": {
     "home": {
-    "mapSection": {
-      "badge": "New & exclusive",
-      "title": "Search with the interactive map",
-      "description": "Discover promising neighborhoods and compare prices in your favorite areas directly through our smart, real-time map.",
-      "features": {
-        "location": {
-          "title": "Precise location",
-          "description": "Find nearby services such as schools and hospitals."
+      "mapSection": {
+        "badge": "New & exclusive",
+        "title": "Search with the interactive map",
+        "description": "Discover promising neighborhoods and compare prices in your favorite areas directly through our smart, real-time map.",
+        "features": {
+          "location": {
+            "title": "Precise location",
+            "description": "Find nearby services such as schools and hospitals."
+          },
+          "prices": {
+            "title": "Neighborhood price insights",
+            "description": "A chart showing how price per meter changes in each neighborhood."
+          }
         },
-        "prices": {
-          "title": "Neighborhood price insights",
-          "description": "A chart showing how price per meter changes in each neighborhood."
-        }
-      },
-      "cta": "Enable location",
-      "dialogTitle": "Location map",
-      "mapAlt": "Map showing the selected location",
-      "close": "Close"
+        "cta": "Enable location",
+        "dialogTitle": "Location map",
+        "mapAlt": "Map showing the selected location",
+        "close": "Close"
+      }
+    },
+    "about": {
+      "contactSection": {
+        "title": "Are you ready to start your real estate journey?",
+        "description": "Join thousands of seekers and advertisers on Aqar Road today",
+        "addProperty": "Add your property for free",
+        "contactUs": "Contact us"
+      }
+    }
+  },
+  "favorites": {
+    "meta": {
+      "title": "Favorites"
+    },
+    "title": "Favorites",
+    "filtersLabel": "Filter by property type",
+    "filters": {
+      "all": "All",
+      "apartment": "Apartments",
+      "villa": "Villas",
+      "office": "Offices"
+    },
+    "count": "<number>{count}</number> results",
+    "noResults": "No results found",
+    "empty": {
+      "title": "No saved properties yet",
+      "description": "Save the properties you like to find them again easily.",
+      "cta": "Browse properties"
+    }
+  },
+  "properties": {
+    "propertyCard": {
+      "verified": "Verified",
+      "favorite": "Save {title} to favorites",
+      "price": "{period, select, yearly {EGP {amount} / year} monthly {EGP {amount} / month} other {EGP {amount}}}",
+      "bedrooms": "{count, plural, one {# room} other {# rooms}}",
+      "bathrooms": "{count, plural, one {# bath} other {# baths}}",
+      "area": "{value} m²",
+      "specsLabel": "Property details"
     }
   },
   "userJourney": {
-  "title": "User Journey",
-  "subtitle": "Smart solutions for all your real estate needs under one roof",
-  "cards": {
-    "item1": {
-      "title": "Choosing the Right Property",
-      "description": "Browse and filter the best available options to find the property that accurately meets your needs"
-    },
-    "item2": {
-      "title": "Inspection and Direct Communication",
-      "description": "Schedule appointments to inspect the property on-site and communicate directly with the owner to finalize the deal"
-    },
-    "item3": {
-      "title": "Reviewing Papers and Signing Contracts",
-      "description": "Comprehensive legal inspection of official documents and papers to ensure the safety and completion of the purchase process"
+    "title": "User Journey",
+    "subtitle": "Smart solutions for all your real estate needs under one roof",
+    "cards": {
+      "item1": {
+        "title": "Choosing the Right Property",
+        "description": "Browse and filter the best available options to find the property that accurately meets your needs"
+      },
+      "item2": {
+        "title": "Inspection and Direct Communication",
+        "description": "Schedule appointments to inspect the property on-site and communicate directly with the owner to finalize the deal"
+      },
+      "item3": {
+        "title": "Reviewing Papers and Signing Contracts",
+        "description": "Comprehensive legal inspection of official documents and papers to ensure the safety and completion of the purchase process"
+      }
     }
   }
-}
 }

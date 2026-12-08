@@ -2,4 +2,11 @@
 export {
   Navigation as NavigationIcon,
   TrendingUp as TrendingUpIcon,
+  Heart as HeartIcon,
+  BadgeCheck as BadgeCheckIcon,
+  MapPin as MapPinIcon,
+  Bath as BathIcon,
+  BedDouble as BedIcon,
+  VectorSquare as AreaIcon,
+  SearchAlert as SearchAlertIcon,
 } from "lucide-react"

@@ -38,7 +38,6 @@
   background-color: var(--color-secondary);
 }
 
-
 /* ================= Background ================= */
 @utility ds-bg {
   background-color: var(--color-bg);
@@ -66,6 +65,12 @@
 }
 @utility ds-bg-primary-300 {
   background-color: var(--color-primary-300);
+}
+@utility ds-bg-surface-light {
+  background-color: var(--color-surface-light);
+}
+@utility ds-bg-surface-light-hover {
+  background-color: var(--color-surface-light-hover);
 }
 
 /* ================= Status ================= */
@@ -130,6 +135,12 @@
 @utility ds-bg-status-closed {
   background-color: var(--color-status-closed);
 }
+@utility ds-bg-property-card {
+  background-color: var(--color-bg-property-card);
+}
+@utility ds-bg-done {
+  background-color: var(--color-done);
+}
 
 /* ================= Text ================= */
 @utility ds-text-primary {
@@ -168,16 +179,22 @@
 @utility ds-text-role {
   color: var(--color-role);
 }
+
 @utility ds-text-description {
-  color: var(--color-text-description); 
+  color: var(--color-text-description);
 }
 @utility ds-text-header {
-  color: var(--color-text-dash); 
+  color: var(--color-text-dash);
 }
 @utility ds-text-white-alt {
-  color: var(--white-alt); 
+  color: var(--white-alt);
 }
-
+@utility ds-text-light {
+  color: var(--color-text-light);
+}
+@utility ds-text-error-notification {
+  color: var(--color-error-notification);
+}
 
 /* ================= Borders ================= */
 @utility ds-border {
@@ -204,6 +221,9 @@
 @utility ds-border-error {
   border-color: var(--color-error);
 }
+@utility ds-border-empty-state {
+  border-color: var(--border-color-empty-state);
+}
 
 /* ================= Shadows ================= */
 @utility ds-shadow-sm {
@@ -221,6 +241,9 @@
 @utility ds-shadow-faq-card {
   box-shadow: var(--shadow-faq-card);
 }
+@utility ds-shadow-verified-badge {
+  box-shadow: var(--shadow-verified-badge);
+}
 
 /* ================= Focus & motion ================= */
 @utility ds-focus-ring {
@@ -236,4 +259,15 @@
   transition-property: color, background-color, border-color, box-shadow, opacity, transform;
   transition-duration: var(--motion-fast);
   transition-timing-function: var(--ease-out);
+}
+@keyframes marquee {
+  from {
+    transform: translate(0);
+  }
+  to {
+    transform: translate(-50%);
+  }
+}
+@utility ds-animate-marquee {
+  animation: marquee 8s linear infinite;
 }
