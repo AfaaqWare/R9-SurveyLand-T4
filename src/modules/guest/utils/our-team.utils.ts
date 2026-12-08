@@ -5,9 +5,29 @@ import kareemImage from "@/assets/images/our-team/member4.png";
 import ahmedImage from "@/assets/images/our-team/member5.png";
 
 export const teamMembers = [
-    { id: 5, name: "أحمد الشرقاوي", role: "المدير التنفيذي", image: ahmedImage },
-    { id: 1, name: "نور الهدى", role: "مديرة التسويق", image: noorImage },
-    { id: 3, name: "كريم نبيل", role: "مدير التقنية", image: kareemImage },
-    { id: 2, name: "مصطفى محمد", role: "مدير الإنتاج", image: mostafaImage },
-    { id: 4, name: "سارة منصور", role: "مديرة المنتج", image: saraImage },
-];
+    {
+        id: 5,
+        key: "ahmed",
+        image: ahmedImage,
+    },
+    {
+        id: 1,
+        key: "noor",
+        image: noorImage,
+    },
+    {
+        id: 3,
+        key: "kareem",
+        image: kareemImage,
+    },
+    {
+        id: 2,
+        key: "mostafa",
+        image: mostafaImage,
+    },
+    {
+        id: 4,
+        key: "sara",
+        image: saraImage,
+    },
+]

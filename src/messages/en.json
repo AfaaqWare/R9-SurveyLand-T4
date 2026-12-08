@@ -15,5 +15,65 @@
       "description": "Sorry, the page you are looking for does not exist or has been moved.",
       "backHome": "Back to home"
     }
+  },
+  "guest":
+  {
+    "about": {
+      "our-team": {
+        "title": "Our Team",
+        "description": "The minds driven by a passion for real estate and technology",
+        "members": {
+          "ahmed": {
+            "name": "Ahmed Elsharkawy",
+            "role": "Executive Director"
+          },
+          "noor": {
+            "name": "Noor Elhoda",
+            "role": "Marketing Manager"
+          },
+          "kareem": {
+            "name": "Kareem Nabil",
+            "role": "Technology Manager"
+          },
+          "mostafa": {
+            "name": "Mostafa Mohamed",
+            "role": "Production Manager"
+          },
+          "sara": {
+            "name": "Sara Mansour",
+            "role": "Product Manager"
+          }
+        }
+      },
+      "cta": {
+        "title": "Are you ready to start your real estate journey?",
+        "description": "Join thousands of property seekers and advertisers on Aqar Road today",
+        "contact": "Contact Us",
+        "add-property": "List Your Property for Free"
+      }
+    }
+  },
+  "members": {
+    "ahmed": {
+      "name": "Ahmed Elsharkawy",
+      "role": "Executive Director"
+    },
+    "noor": {
+      "name": "Noor Elhoda",
+      "role": "Marketing Manager"
+    },
+    "kareem": {
+      "name": "Kareem Nabil",
+      "role": "Technology Manager"
+    },
+    "mostafa": {
+      "name": "Mostafa Mohamed",
+      "role": "Production Manager"
+    },
+    "sara": {
+      "name": "Sara Mansour",
+      "role": "Product Manager"
+    }
   }
+
 }
