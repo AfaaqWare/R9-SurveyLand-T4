@@ -1,4 +1,9 @@
 {
+  "site": {
+    "meta": {
+      "description": "منصة عقارية تربط الباحثين عن عقار بالملاك والوسطاء العقاريين"
+    }
+  },
   "ui-state": {
     "empty": {
       "default": "لا توجد بيانات لعرضها."
@@ -16,40 +21,103 @@
       "backHome": "العودة إلى الصفحة الرئيسية"
     }
   },
+  "locale-switcher": {
+    "ar": "العربية",
+    "en": "English",
+    "switchTo": "التبديل إلى {language}"
+  },
   "guest": {
+    "home": {
+      "mapSection": {
+        "badge": "جديد وحصري",
+        "title": "ابحث بالخريطة التفاعلية",
+        "description": "اكتشف الأحياء الواعدة وقارن بين الأسعار في مناطقك المفضلة مباشرة عبر خريطتنا الذكية المحدثة لحظياً.",
+        "features": {
+          "location": {
+            "title": "تحديد المواقع بدقة",
+            "description": "اعثر على الخدمات القريبة مثل المدارس والمستشفيات."
+          },
+          "prices": {
+            "title": "تحليلات أسعار الحي",
+            "description": "رسم بياني يوضح تطور أسعار المتر في كل حي."
+          }
+        },
+        "cta": "تفعيل الموقع",
+        "dialogTitle": "خريطة الموقع",
+        "mapAlt": "خريطة توضح الموقع المحدد",
+        "close": "إغلاق"
+      }
+    },
     "about": {
-      "our-team": {
-        "title": "فريقنا",
-        "description": "العقول التي تُديرها شغف العقارات والتقنية",
+      "contactSection": {
+        "title": "هل أنت مستعد تبدأ رحلتك العقارية؟",
+        "description": "انضم لآلاف الباحثين والمعلنين على عقار رود اليوم",
+        "addProperty": "أضف عقارك مجاناً",
+        "contactUs": "تواصل معنا"
+      },
+       "our-team": {
+        "title": "Our Team",
+        "description": "The minds driven by a passion for real estate and technology",
         "members": {
           "ahmed": {
-            "name": "أحمد الشرقاوي",
-            "role": "المدير التنفيذي"
+            "name": "Ahmed Elsharkawy",
+            "role": "Executive Director"
           },
           "noor": {
-            "name": "نور الهدى",
-            "role": "مديرة التسويق"
+            "name": "Noor Elhoda",
+            "role": "Marketing Manager"
           },
           "kareem": {
-            "name": "كريم نبيل",
-            "role": "مدير التقنية"
+            "name": "Kareem Nabil",
+            "role": "Technology Manager"
           },
           "mostafa": {
-            "name": "مصطفى محمد",
-            "role": "مدير الإنتاج"
+            "name": "Mostafa Mohamed",
+            "role": "Production Manager"
           },
           "sara": {
-            "name": "سارة منصور",
-            "role": "مديرة المنتج"
+            "name": "Sara Mansour",
+            "role": "Product Manager"
           }
         }
       },
       "cta": {
-        "title": "هل أنت مستعد تبدأ رحلتك العقارية؟",
-        "description": "انضم لآلاف الباحثين والمعلنين على عقار رود اليوم",
-        "contact": "تواصل معنا",
-        "add-property": "أضف عقارك مجاناً"
+        "title": "Are you ready to start your real estate journey?",
+        "description": "Join thousands of property seekers and advertisers on Aqar Road today",
+        "contact": "Contact Us",
+        "add-property": "List Your Property for Free"
       }
+    }
+  },
+  "favorites": {
+    "meta": {
+      "title": "المفضلة"
+    },
+    "title": "المفضلة",
+    "filtersLabel": "تصفية حسب نوع العقار",
+    "filters": {
+      "all": "الكل",
+      "apartment": "شقق",
+      "villa": "فيلل",
+      "office": "مكاتب"
+    },
+    "count": "<number>{count}</number> من نتائج البحث",
+    "noResults": "لا يوجد نتائج",
+    "empty": {
+      "title": "لا توجد عقارات محفوظة",
+      "description": "ابدأ بإضافة العقارات التي تعجبك إلى المفضلة للرجوع إليها بسهولة.",
+      "cta": "تصفح العقارات"
+    }
+  },
+  "properties": {
+    "propertyCard": {
+      "verified": "موثوق",
+      "favorite": "حفظ {title} في المفضلة",
+      "price": "{period, select, yearly {{amount} ج.م / سنوي} monthly {{amount} ج.م / شهري} other {{amount} ج.م}}",
+      "bedrooms": "{count, plural, one  {غرفة} two {غرفتان} few {# غرف} other {# غرفة}}",
+      "bathrooms": "{count, plural, one {حمام} two {حمامان} few {# حمامات} other {# حمام}}",
+      "area": "{value}م²",
+      "specsLabel": "مواصفات العقار"
     }
   }
 }

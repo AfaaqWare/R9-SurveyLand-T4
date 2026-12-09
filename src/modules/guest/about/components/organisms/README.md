@@ -1,1 +1,1 @@
-Guest module organisms: larger compositions (property grid, search bar, hero section).
+About page organisms: complete sections composed of molecules and atoms (hero, mission, team, etc...).

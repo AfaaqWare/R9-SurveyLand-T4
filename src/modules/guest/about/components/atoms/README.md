@@ -1,1 +1,1 @@
-Guest module atoms: the smallest presentational building blocks (badges, labels, icons).
+About page atoms: the smallest presentational building blocks (headings, labels, icons, badges) used only by the about page.

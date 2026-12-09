@@ -1,1 +1,1 @@
-Guest module molecules: small compositions of atoms (property card header, filters).
+About page molecules: small compositions of atoms (e.g. a stat block, a team card header) used only by the about page.

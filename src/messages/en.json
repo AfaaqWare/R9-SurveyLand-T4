@@ -1,4 +1,9 @@
 {
+  "site": {
+    "meta": {
+      "description": "A real estate platform that connects property seekers with property owners and real estate agents"
+    }
+  },
   "ui-state": {
     "empty": {
       "default": "There is no data to display."
@@ -16,10 +21,41 @@
       "backHome": "Back to home"
     }
   },
-  "guest":
-  {
+  "locale-switcher": {
+    "ar": "العربية",
+    "en": "English",
+    "switchTo": "Switch to {language}"
+  },
+  "guest": {
+    "home": {
+      "mapSection": {
+        "badge": "New & exclusive",
+        "title": "Search with the interactive map",
+        "description": "Discover promising neighborhoods and compare prices in your favorite areas directly through our smart, real-time map.",
+        "features": {
+          "location": {
+            "title": "Precise location",
+            "description": "Find nearby services such as schools and hospitals."
+          },
+          "prices": {
+            "title": "Neighborhood price insights",
+            "description": "A chart showing how price per meter changes in each neighborhood."
+          }
+        },
+        "cta": "Enable location",
+        "dialogTitle": "Location map",
+        "mapAlt": "Map showing the selected location",
+        "close": "Close"
+      }
+    },
     "about": {
-      "our-team": {
+      "contactSection": {
+        "title": "Are you ready to start your real estate journey?",
+        "description": "Join thousands of seekers and advertisers on Aqar Road today",
+        "addProperty": "Add your property for free",
+        "contactUs": "Contact us"
+      },
+        "our-team": {
         "title": "Our Team",
         "description": "The minds driven by a passion for real estate and technology",
         "members": {
@@ -53,26 +89,35 @@
       }
     }
   },
-  "members": {
-    "ahmed": {
-      "name": "Ahmed Elsharkawy",
-      "role": "Executive Director"
+  "favorites": {
+    "meta": {
+      "title": "Favorites"
     },
-    "noor": {
-      "name": "Noor Elhoda",
-      "role": "Marketing Manager"
+    "title": "Favorites",
+    "filtersLabel": "Filter by property type",
+    "filters": {
+      "all": "All",
+      "apartment": "Apartments",
+      "villa": "Villas",
+      "office": "Offices"
     },
-    "kareem": {
-      "name": "Kareem Nabil",
-      "role": "Technology Manager"
-    },
-    "mostafa": {
-      "name": "Mostafa Mohamed",
-      "role": "Production Manager"
-    },
-    "sara": {
-      "name": "Sara Mansour",
-      "role": "Product Manager"
+    "count": "<number>{count}</number> results",
+    "noResults": "No results found",
+    "empty": {
+      "title": "No saved properties yet",
+      "description": "Save the properties you like to find them again easily.",
+      "cta": "Browse properties"
+    }
+  },
+  "properties": {
+    "propertyCard": {
+      "verified": "Verified",
+      "favorite": "Save {title} to favorites",
+      "price": "{period, select, yearly {EGP {amount} / year} monthly {EGP {amount} / month} other {EGP {amount}}}",
+      "bedrooms": "{count, plural, one {# room} other {# rooms}}",
+      "bathrooms": "{count, plural, one {# bath} other {# baths}}",
+      "area": "{value} m²",
+      "specsLabel": "Property details"
     }
   }
 
