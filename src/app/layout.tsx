@@ -6,6 +6,8 @@ import { DirectionProvider } from "@/shared/components/ui/direction";
 import Navbar from "@/shared/components/molecules/Navbar";
 import Footer from "@/shared/components/organisms/Footer";
 import "./globals.css";
+import { getTranslations } from "next-intl/server";
+import { defaultSeo } from "@/core/seo/seo.config";
 
 const cairo = Cairo({
   variable: "--font-cairo",
@@ -18,11 +20,19 @@ const geistMono = Geist_Mono({
   subsets: ["latin"],
 });
 
-export const metadata: Metadata = {
-  title: "Aqar Road",
-  description:
-    "A real estate platform that connects property seekers with property owners and real estate agents",
-};
+
+export async function generateMetadata(): Promise<Metadata> {
+  const t = await getTranslations("site.meta")
+
+  return {
+    title: {
+      template: `%s | ${defaultSeo.siteName}`,
+      default: defaultSeo.siteName,
+    },
+    description: t("description"),
+  }
+}
+
 
 // The locale is read from a cookie so a single URL can be served in Arabic or
 // English. Allow the root layout to block prerendering to resolve it.
@@ -40,8 +50,8 @@ export default async function RootLayout({ children }: LayoutProps<"/">) {
       className={`${cairo.variable} ${geistMono.variable} h-full antialiased`}
     >
       <body className="min-h-full flex flex-col">
-        <Navbar />
         <NextIntlClientProvider locale={locale} messages={messages}>
+          <Navbar />
           <DirectionProvider direction={direction}>
             {children}
           </DirectionProvider>

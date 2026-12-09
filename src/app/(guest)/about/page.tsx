@@ -1,4 +1,4 @@
-// import AboutHeroSection from "@/modules/guest/components/organisms/about/AboutHeroSection";
+import AboutHeroSection from "@/modules/guest/about/components/organisms/AboutHeroSection";
 import { AboutContactSection } from "@/modules/guest/components/organisms/AboutContactSection";
 
 export default function AboutPage() {
