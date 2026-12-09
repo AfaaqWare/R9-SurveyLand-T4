@@ -4,6 +4,7 @@ import type {
     PrivacyContentLinkProps,
 } from "@/modules/guest/types/privacy.types";
 
+// Legal Document Badge
 export function PrivacyTopSectionAtoms({
                                            children,
                                        }: LegalDocumentBadgeProps) {
@@ -13,10 +14,10 @@ export function PrivacyTopSectionAtoms({
                 inline-flex items-center justify-center
                 whitespace-nowrap
                 rounded-full
-                border border-[var(--gold-dark-active)]
+                border ds-border-gold-dark-active
                 px-4 py-2
                 text-xs font-bold
-                text-[var(--gold-dark)]
+                ds-text-gold-dark
                 font-sans
                 backdrop-blur-lg
                 transition-all duration-500
@@ -27,6 +28,7 @@ export function PrivacyTopSectionAtoms({
     );
 }
 
+// Privacy Document Content Link
 export function PrivacyContentLink({
                                        children,
                                        href,
@@ -37,15 +39,15 @@ export function PrivacyContentLink({
             className="
                 flex
                 rounded-[10px]
-                border border-[var(--gold-light-active)]
-                bg-[var(--gold)]
-                px-1 py-3
-               text-right
+                border ds-border-privacy
+                ds-bg-privacy-card
+                ps-1 -1 py-3
 
+                text-right
                 text-sm font-medium
-                text-[var(--blue-dark)]
+                ds-text-blue-dark
                 transition-colors duration-300
-                hover:bg-[var(--gold-light)]
+                hover:ds-bg-primary-300
             "
         >
             {children}

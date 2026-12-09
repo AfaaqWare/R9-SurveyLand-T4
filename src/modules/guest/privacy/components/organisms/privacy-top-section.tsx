@@ -1,11 +1,12 @@
 
-// Components
-import {
-    PrivacyTopSectionMolecules,
-    PrivacyCommitmentCard,
-} from "@/modules/guest/components/molecules/privacy-top-section";
+import { useTranslations } from "next-intl";
 
-import { PrivacyContentLink } from "@/modules/guest/components/atoms/privacy-top-section";
+// Components
+import { PrivacyContentLink } from "@/modules/guest/privacy/components/atoms/privacy-top-section";
+import {
+    PrivacyCommitmentCard,
+    PrivacyTopSectionMolecules,
+} from "@/modules/guest/privacy/components/molecules/privacy-top-section";
 
 // Assets
 import rectangle from "@/assets/images/Rectangle.png";
@@ -14,6 +15,8 @@ import rectangle from "@/assets/images/Rectangle.png";
 import { privacyTopics } from "@/modules/guest/utils/privacy-page.utils";
 
 export default function PrivacyTopSectionOrganisms() {
+    const t = useTranslations("guest.privacy");
+
     return (
         <>
             {/* Privacy Hero Section */}
@@ -33,7 +36,7 @@ export default function PrivacyTopSectionOrganisms() {
                     py-10
                 "
             >
-                {/* Hero Content: Badge, Title, Description */}
+                {/* Hero Content */}
                 <div className="relative z-10 w-full">
                     <PrivacyTopSectionMolecules />
                 </div>
@@ -43,7 +46,7 @@ export default function PrivacyTopSectionOrganisms() {
             <div
                 className="
                     w-full
-                    bg-[var(--color-bg)]
+                    ds-bg
                     py-[40px] sm:py-[56px]
                 "
             >
@@ -62,11 +65,11 @@ export default function PrivacyTopSectionOrganisms() {
                             text-right
                             text-[22px] sm:text-[24px]
                             font-bold
-                            text-[var(--blue-dark)]
+                            ds-text-blue-dark
                             font-heading
                         "
                     >
-                        محتويات الوثيقة
+                        {t("contents.title")}
                     </h2>
 
                     {/* Privacy Topics Links */}
@@ -85,14 +88,14 @@ export default function PrivacyTopSectionOrganisms() {
                                 href={`#${topic.id}`}
                             >
                                 <p className="text-s">
-                                    {topic.title}
+                                    {t(`topics.${topic.key}`)}
                                 </p>
                             </PrivacyContentLink>
                         ))}
                     </div>
 
                     {/* Privacy Commitment Card */}
-                    <div className="mt-[56px] sm:mt-[64px]">
+                    <div className="mt-[70px] bg-comment rounded-xl shadow-xs sm:mt-[64px]">
                         <PrivacyCommitmentCard />
                     </div>
                 </div>

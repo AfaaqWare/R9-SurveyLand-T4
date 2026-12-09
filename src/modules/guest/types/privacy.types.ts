@@ -1,9 +1,11 @@
 
+import type { ReactNode } from "react";
+
 export type LegalDocumentBadgeProps = {
-    children: React.ReactNode;
+    children: ReactNode;
 };
 
- export type PrivacyContentLinkProps = {
-    children: React.ReactNode;
+export type PrivacyContentLinkProps = {
+    children: ReactNode;
     href: string;
-}
+};

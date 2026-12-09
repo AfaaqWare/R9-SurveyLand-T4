@@ -1,34 +1,35 @@
+
 export const privacyTopics = [
     {
         id: "collected-data",
-        title: "البيانات التي نجمعها",
+        key: "collectedData",
     },
     {
         id: "data-usage",
-        title: "كيف نستخدم بياناتك",
+        key: "dataUsage",
     },
     {
         id: "data-sharing",
-        title: "كيفية مشاركة البيانات",
+        key: "dataSharing",
     },
     {
         id: "data-security",
-        title: "حماية البيانات والأمن",
+        key: "dataSecurity",
     },
     {
         id: "data-rights",
-        title: "حقوقك على بياناتك",
+        key: "dataRights",
     },
     {
         id: "cookies",
-        title: "ملفات تعريف الارتباط (Cookies)",
+        key: "cookies",
     },
     {
         id: "data-types",
-        title: "أنواع البيانات التي نجمعها",
+        key: "dataTypes",
     },
     {
         id: "data-retention",
-        title: "فترة الاحتفاظ بالبيانات",
+        key: "dataRetention",
     },
-];
+] as const;

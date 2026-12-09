@@ -48,6 +48,9 @@
 @utility ds-bg-card {
   background-color: var(--color-bg-card);
 }
+@utility ds-bg-comment {
+  background-color: var(--color-bg-comment);
+}
 @utility ds-bg-form {
   background-color: var(--color-form);
 }
@@ -79,6 +82,9 @@
 }
 @utility ds-bg-role-soft {
   background-color: var(--color-role-bg);
+}
+@utility ds-bg-privacy-card {
+  background-color: var(--color-privacy-card);
 }
 
 /* ================= Dashboard stats ================= */
@@ -167,10 +173,20 @@
 @utility ds-text-role {
   color: var(--color-role);
 }
+@utility ds-text-gold-dark {
+  color: var(--gold-dark);
+}
+
+@utility ds-text-blue-dark {
+  color: var(--blue-dark);
+}
 
 /* ================= Borders ================= */
 @utility ds-border {
   border-color: var(--border-color);
+}
+@utility ds-border-privacy {
+  border-color: var(--border-color-privacy-card);
 }
 @utility ds-border-alt {
   border-color: var(--border-color-alt);
@@ -178,6 +194,11 @@
 @utility ds-border-card {
   border-color: var(--border-color-card);
 }
+
+@utility ds-border-gold-dark-active {
+  border-color: var(--gold-dark-active);
+}
+
 @utility ds-border-muted {
   border-color: var(--border-color-muted);
 }
