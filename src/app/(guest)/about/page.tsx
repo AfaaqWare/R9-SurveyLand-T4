@@ -4,7 +4,7 @@ import { AboutContactSection } from "@/modules/guest/components/organisms/AboutC
 export default function AboutPage() {
   return (
     <div className="flex-1 bg-background">
-      <AboutHeroSection />
+      {/* <AboutHeroSection /> */}
       <AboutContactSection />
     </div>
   );

@@ -179,13 +179,18 @@
 @utility ds-text-role {
   color: var(--color-role);
 }
+@utility ds-text-gold {
+  color: var(--gold-normal);
+}
+@utility ds-footerText-gold {
+  color: var(--gold-light-active);
+}
 @utility ds-text-light {
   color: var(--color-text-light);
 }
 @utility ds-text-error-notification {
   color: var(--color-error-notification);
 }
-
 
 /* ================= Borders ================= */
 @utility ds-border {
@@ -251,7 +256,7 @@
   transition-duration: var(--motion-fast);
   transition-timing-function: var(--ease-out);
 }
-@keyframes marquee{
+@keyframes marquee {
   from {
     transform: translate(0);
   }

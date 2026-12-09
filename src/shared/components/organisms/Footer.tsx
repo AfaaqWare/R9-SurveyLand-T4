@@ -21,7 +21,7 @@ function Footer() {
                 عقار رود
               </p>
             </div>
-            <p className="text-[#E9E3D0] w-67">
+            <p className="ds-footerText-gold w-67">
               المنصة العقارية الأكثر ثقة في مصر والشرق الاوسط ، نوفر لك حلولاً
               سكنية واستثمارية متكاملة بلمسة تقنية حديثة.
             </p>
@@ -33,7 +33,7 @@ function Footer() {
                 روابط سريعة
               </p>
             </div>
-            <ul className="flex flex-col gap-1 text-[#E9E3D0] ">
+            <ul className="flex flex-col gap-1 ds-footerText-gold ">
               <li>
                 <a href="">تعرف علينا</a>
               </li>
@@ -55,7 +55,7 @@ function Footer() {
                 المشاريع
               </p>
             </div>
-            <ul className="flex flex-col gap-1 text-[#E9E3D0] ">
+            <ul className="flex flex-col gap-1 ds-footerText-gold ">
               <li>
                 <a href="">مشاريع العاصمة الإدارية الجديدة</a>
               </li>
@@ -78,7 +78,7 @@ function Footer() {
               </p>
             </div>
             <div className="flex flex-col">
-              <p className="text-[#E9E3D0] text-[14px] mb-2">
+              <p className="ds-footerText-gold text-[14px] mb-2">
                 اشترك لتصلك أحدث المشاريع والعروض العقارية حصرياً.
               </p>
             </div>

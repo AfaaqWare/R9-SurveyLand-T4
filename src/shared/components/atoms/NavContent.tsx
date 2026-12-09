@@ -1,4 +1,4 @@
-import NavData from "../../utils/NavData";
+import NavData from "@/shared/utils/data";
 
 function NavContent() {
   return (
@@ -9,7 +9,7 @@ function NavContent() {
             <a
               href={item.link}
               autoFocus={item.id === 1}
-              className="text-[#B9A666] hover:text-[#a08d50] focus:text-[#a08d50] focus:underline outline-none transition-all text-[16px]"
+              className="ds-text-gold hover:text-[#a08d50] focus:text-[#a08d50] focus:underline outline-none transition-all text-[16px]"
             >
               {item.title}
             </a>

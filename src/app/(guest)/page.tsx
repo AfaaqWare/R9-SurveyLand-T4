@@ -10,6 +10,7 @@ export default function Home() {
       <HeroSection />
       <MapSearchSection />
       <SpecialDevelopersSec />
+      <SpecialDevelopersSec />
       <ReviewSection />
       <TestimonialCard />
     </main>

@@ -1,11 +1,17 @@
-import type { ReactNode } from "react"
 
+import type { ReactNode } from "react"
+import type { ComponentProps, ComponentType, SVGProps } from "react"
+
+export interface NavItem {
+  id: number;
+  title: string;
+  link: string;
+}
 export type TextElement = "p" | "span" | "div"
 
 // Property
 export type PropertyType = "apartment" | "villa" | "office"
 
-import type { ComponentProps, ComponentType, SVGProps } from "react"
 
 
 export type PricePeriod = "sale" | "monthly" | "yearly"
