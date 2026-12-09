@@ -29,3 +29,14 @@ export interface AboutStatCardProps {
   label: string;
   className?: string;
 }
+
+// Contact Page Types
+import type { ReactNode } from "react";
+
+export type ContactInfoType = {
+  id: string;
+  title: string;
+  subTitle: string;
+  info: string;
+  icon: ReactNode;
+};
