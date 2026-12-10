@@ -179,7 +179,6 @@
 @utility ds-text-role {
   color: var(--color-role);
 }
-
 @utility ds-text-description {
   color: var(--color-text-description);
 }

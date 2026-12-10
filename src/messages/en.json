@@ -46,7 +46,25 @@
         "dialogTitle": "Location map",
         "mapAlt": "Map showing the selected location",
         "close": "Close"
+      },
+        "userJourney": {
+    "title": "User Journey",
+    "subtitle": "Smart solutions for all your real estate needs under one roof",
+    "cards": {
+      "choosingProperty": {
+        "title": "Choosing the Right Property",
+        "description": "Browse and filter the best available options to find the property that accurately meets your needs"
+      },
+      "inspection": {
+        "title": "Inspection and Direct Communication",
+        "description": "Schedule appointments to inspect the property on-site and communicate directly with the owner to finalize the deal"
+      },
+      "contracts": {
+        "title": "Reviewing Papers and Signing Contracts",
+        "description": "Comprehensive legal inspection of official documents and papers to ensure the safety and completion of the purchase process"
       }
+    }
+  }
     },
     "about": {
       "contactSection": {
@@ -86,24 +104,6 @@
       "bathrooms": "{count, plural, one {# bath} other {# baths}}",
       "area": "{value} m²",
       "specsLabel": "Property details"
-    }
-  },
-  "userJourney": {
-    "title": "User Journey",
-    "subtitle": "Smart solutions for all your real estate needs under one roof",
-    "cards": {
-      "item1": {
-        "title": "Choosing the Right Property",
-        "description": "Browse and filter the best available options to find the property that accurately meets your needs"
-      },
-      "item2": {
-        "title": "Inspection and Direct Communication",
-        "description": "Schedule appointments to inspect the property on-site and communicate directly with the owner to finalize the deal"
-      },
-      "item3": {
-        "title": "Reviewing Papers and Signing Contracts",
-        "description": "Comprehensive legal inspection of official documents and papers to ensure the safety and completion of the purchase process"
-      }
     }
   }
 }

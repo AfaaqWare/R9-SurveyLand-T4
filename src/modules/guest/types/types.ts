@@ -1,4 +1,5 @@
 // Home page types
+import { ElementType } from "react";
 export type CategoryId = "buy" | "rent" | "commercial" | "projects";
 
 export interface SearchFilters {
@@ -39,4 +40,11 @@ export type SearchPropType = {
 export interface CategoryTab {
   readonly id: CategoryId;
   readonly label: string;
+}
+
+export type UserJourneyKey = "choosingProperty" | "inspection" | "contracts" 
+export interface UserJourneyType {
+  id:number;
+  key: UserJourneyKey;
+  icon:ElementType;
 }
