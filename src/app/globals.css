@@ -66,6 +66,18 @@
 @utility ds-bg-primary-300 {
   background-color: var(--color-primary-300);
 }
+@utility ds-bg-blue-light-hover {
+  background-color: var(--blue-light-hover);
+}
+
+
+@utility ds-bg-gold-light-hover {
+  background-color: var(--gold-light-hover);
+}
+
+@utility ds-bg-dash {
+  background-color: var(--color-text-dash);
+}
 @utility ds-bg-surface-light {
   background-color: var(--color-surface-light);
 }
@@ -158,6 +170,9 @@
 @utility ds-text-dash {
   color: var(--color-text-dash);
 }
+@utility ds-bg-dash {
+  background-color: var(--color-text-dash);
+}
 @utility ds-text-dash-secondary {
   color: var(--color-text-dash-secondary);
 }
@@ -179,6 +194,13 @@
 @utility ds-text-role {
   color: var(--color-role);
 }
+@utility ds-text-gold-dark {
+  color: var(--gold-dark);
+}
+
+@utility ds-text-blue-dark-hover {
+  color: var(--blue-dark-hover);
+}
 @utility ds-text-light {
   color: var(--color-text-light);
 }
@@ -190,6 +212,9 @@
 /* ================= Borders ================= */
 @utility ds-border {
   border-color: var(--border-color);
+}
+@utility ds-border-gold-dark-hover {
+  border-color: var(--gold-dark-hover);
 }
 @utility ds-border-alt {
   border-color: var(--border-color-alt);
