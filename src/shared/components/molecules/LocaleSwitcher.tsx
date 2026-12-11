@@ -5,10 +5,12 @@ import { useLocale, useTranslations } from "next-intl";
 import { useTransition } from "react";
 import { setLocale } from "@/i18n/actions";
 import { cn } from "@/lib/utils";
+import { useRouter } from "next/navigation";
 
 export default function LocaleSwitcher({ className }: { className?: string }) {
   const t = useTranslations("locale-switcher");
   const locale = useLocale();
+  const router = useRouter();
   const [isPending, startTransition] = useTransition();
 
   const nextLocale = locale === "ar" ? "en" : "ar";
@@ -17,6 +19,7 @@ export default function LocaleSwitcher({ className }: { className?: string }) {
   const handleSwitch = () => {
     startTransition(async () => {
       await setLocale(nextLocale);
+      router.refresh();
     });
   };
 
@@ -28,11 +31,11 @@ export default function LocaleSwitcher({ className }: { className?: string }) {
       aria-label={t("switchTo", { language: nextLocaleLabel })}
       title={t("switchTo", { language: nextLocaleLabel })}
       className={cn(
-        "inline-flex h-9 cursor-pointer items-center justify-center gap-1.5 rounded-full border border-border bg-card px-3 text-sm font-medium text-foreground shadow-sm transition-colors select-none",
+        "border-border bg-card text-foreground inline-flex h-9 cursor-pointer items-center justify-center gap-1.5 rounded-full border px-3 text-sm font-medium shadow-sm transition-colors select-none",
         "hover:border-primary hover:bg-accent hover:text-accent-foreground",
-        "focus-visible:ring-2 focus-visible:ring-ring/50 focus-visible:outline-none",
+        "focus-visible:ring-ring/50 focus-visible:ring-2 focus-visible:outline-none",
         "disabled:cursor-wait disabled:opacity-70",
-        className,
+        className
       )}
     >
       {isPending ? (
