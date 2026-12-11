@@ -2,6 +2,13 @@ import type { ReactNode } from "react"
 
 export type TextElement = "p" | "span" | "div"
 
+export type UserProfileSummary = {
+  name: string
+  initial: string
+  verifiedLabel: string
+  avatarUrl: string
+}
+
 // Property
 export type PropertyType = "apartment" | "villa" | "office"
 
