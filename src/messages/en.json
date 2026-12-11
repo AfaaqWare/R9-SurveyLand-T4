@@ -21,6 +21,7 @@
       "backHome": "Back to home"
     }
   },
+  
   "locale-switcher": {
     "ar": "العربية",
     "en": "English",
@@ -127,6 +128,30 @@
         "title": "Have a legal inquiry?",
         "subtitle": "Our legal support team is available to answer all your questions.",
         "buttonLabel": "Contact our legal team"
+      }
+    },  "privacy": {
+      "hero": {
+        "badge": "Legal Document",
+        "title": "Privacy Policy",
+        "description": "We are committed to protecting your privacy and personal data. Learn how we collect, use, and protect your information.",
+        "lastUpdated": "Last updated: January 2026"
+      },
+      "contents": {
+        "title": "Document Contents"
+      },
+      "topics": {
+        "collectedData": "Data We Collect",
+        "dataUsage": "How We Use Your Data",
+        "dataSharing": "Data Sharing",
+        "dataSecurity": "Data Protection and Security",
+        "dataRights": "Your Data Rights",
+        "cookies": "Cookies",
+        "dataTypes": "Types of Data We Collect",
+        "dataRetention": "Data Retention Period"
+      },
+      "commitment": {
+        "title": "Our Commitment to Your Privacy",
+        "description": "Your privacy is more than a legal obligation; it is a fundamental principle of how we operate. We do not sell your data or share it except in the cases expressly stated in this policy."
       }
     }
   },

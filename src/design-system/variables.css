@@ -23,6 +23,7 @@
   --color-popover: var(--popover);
   --color-popover-foreground: var(--popover-foreground);
   --color-primary: var(--gold-normal);
+  --color-comment: var(--color-bg-comment);
   --color-primary-foreground: var(--primary-foreground);
   --color-primary-hover: var(--gold-normal-hover);
   --color-secondary: var(--blue-normal);
@@ -111,6 +112,7 @@
     --color-bg: #f5f2e8;
     --color-bg-alt: #f9f9fb;
     --color-bg-card: #ffffff;
+    --color-bg-comment:#EBEBEB66;
     --color-dashboard-control-active-border: #1bbfc4;
     --color-dashboard-role-selected-bg: #e9f7f8;
     --color-dashboard-role-icon-bg: #f7f9fb;
@@ -119,6 +121,7 @@
     --color-text-panel: #ffffff;
     --color-bg-disabled: #eff0f3;
     --color-bg-table: #f8f9fb;
+    --color-privacy-card:#F5F0E8;
     --color-badge-gold-bg: #eadfbb;
     --color-surface-light: #e0e2e7;
     --color-surface-light-hover: var(--blue-normal);
@@ -174,6 +177,7 @@
     --border-color: #e5e7eb;
     --border-color-alt: #d1d5db;
     --border-color-card: #f5f5f5;
+    --border-color-privacy-card:#B9A666;
     --border-color-muted: var(--color-primary-200);
     --border-color-focus: var(--color-primary-600);
     --border-color-empty-state: var(--color-text-description);
