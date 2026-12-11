@@ -1,47 +1,23 @@
-"use client";
+import { cookies } from "next/headers";
+import { redirect } from "next/navigation";
+import { ENV } from "@/config/env";
+import { AuthGuardProps } from "../../types/types";
 
-import { useCallback, useEffect, useSyncExternalStore } from "react";
-import { useRouter } from "next/navigation";
-import { TokenService } from "@/services/tokenService";
-import { AuthLoadingScreen } from "../atoms/AuthLoadingScreen";
-import { AuthGuardProps, GuardStatus } from "../../types/types";
-
-function subscribe(callback: () => void) {
-  window.addEventListener("focus", callback);
-  document.addEventListener("visibilitychange", callback);
-  return () => {
-    window.removeEventListener("focus", callback);
-    document.removeEventListener("visibilitychange", callback);
-  };
-}
-
-const getServerSnapshot = (): GuardStatus => "checking";
-
-export function AuthGuard({
+export async function AuthGuard({
   children,
   mode,
   loginPath = "/login",
   homePath = "/",
 }: AuthGuardProps) {
-  const router = useRouter();
+  const cookieStore = await cookies();
+  const isAuthenticated = Boolean(cookieStore.get(ENV.ACCESS_TOKEN_KEY)?.value);
 
-  const getSnapshot = useCallback((): GuardStatus => {
-    const isAuthenticated = TokenService.hasToken();
-    if (mode === "protected" && !isAuthenticated) return "redirecting";
-    if (mode === "guest" && isAuthenticated) return "redirecting";
-    return "authorized";
-  }, [mode]);
+  if (mode === "protected" && !isAuthenticated) {
+    redirect(loginPath);
+  }
 
-  const status = useSyncExternalStore(subscribe, getSnapshot, getServerSnapshot);
-
-  useEffect(() => {
-    if (status === "redirecting") {
-      router.replace(mode === "protected" ? loginPath : homePath);
-    }
-  }, [status, mode, loginPath, homePath, router]);
-
-  if (status !== "authorized") {
-    return <AuthLoadingScreen />;
+  if (mode === "guest" && isAuthenticated) {
+    redirect(homePath);
   }
 
   return <>{children}</>;
