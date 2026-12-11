@@ -132,6 +132,7 @@
       "cta": "Browse properties"
     }
   },
+
   "properties": {
     "propertyCard": {
       "verified": "Verified",
@@ -188,5 +189,30 @@
         "email": "privacy@aqarroad.com"
       }
     }
+  },
+
+  "profile": {
+    "verifiedAccount": "Verified Account",
+    "tabs": {
+      "messages": "Messages",
+      "notifications": "Notifications"
+    }
+  },
+  "messages": {
+    "now": "Now",
+    "conversationsListAriaLabel": "Conversations list",
+    "searchLabel": "Search conversations",
+    "searchPlaceholder": "Search...",
+    "noResults": "No conversations match your search.",
+    "chatWindowAriaLabel": "Chat window",
+    "defaultUserAlt": "User",
+    "pauseAudioAriaLabel": "Pause voice message",
+    "playAudioAriaLabel": "Play voice message",
+    "addAttachmentAriaLabel": "Add attachment",
+    "messageInputLabel": "Write your message here",
+    "messageInputPlaceholder": "Write your message here...",
+    "insertEmojiAriaLabel": "Insert emoji",
+    "attachImageAriaLabel": "Attach image",
+    "sendMessageAriaLabel": "Send message"
   }
 }
