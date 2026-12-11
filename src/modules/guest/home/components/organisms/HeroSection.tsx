@@ -2,22 +2,17 @@
 
 import { useState, useCallback } from "react";
 import Image from "next/image";
+import { useTranslations } from "next-intl";
 import { heroImage } from "@/assets/images/images";
 import SearchComponent from "../molecules/SearchComponent";
-import {
-  FilterType,
-  RealEstateHeroProps,
-  SearchFilters,
-} from "../../../types/types";
-
-// ============================================================================
-// Main Component
-// ============================================================================
+import { FilterType, RealEstateHeroProps, SearchFilters } from "../../../types/types";
 
 export default function HeroSection({
   onSearchSubmit,
   heroImageUrl = heroImage.src,
 }: RealEstateHeroProps) {
+  const t = useTranslations("guest.home.hero");
+
   const [filters, setFilters] = useState<FilterType>({
     activeTab: "buy",
     locationQuery: "",
@@ -34,50 +29,37 @@ export default function HeroSection({
   void handleDismissFeedback;
 
   return (
-    <div className="font-sans min-h-screen bg-background text-foreground ds-transition selection:bg-(--gold-normal)/30">
-      {/* Hero Section Wrapper */}
-      <section
-        aria-label="البحث عن العقارات"
-        className="relative w-full pb-28 sm:pb-32"
-      >
-        {/* Background Image & Twilight Atmospheric Overlay */}
-        <div className="relative w-full z-0 min-h-135 sm:min-h-150 lg:min-h-160 flex flex-col items-center justify-start pt-7 sm:pt-10 px-4 sm:px-6 lg:px-8 overflow-visible">
+    <div className="bg-background text-foreground ds-transition selection:bg-primary/30 min-h-screen font-sans">
+      <section aria-label={t("sectionAriaLabel")} className="relative w-full pb-28 sm:pb-32">
+        <div className="relative z-0 flex min-h-135 w-full flex-col items-center justify-start overflow-visible px-4 pt-7 sm:min-h-150 sm:px-6 sm:pt-10 lg:min-h-160 lg:px-8">
           <Image
             src={heroImageUrl}
-            alt="واجهة فيلا فاخرة حديثة وقت الغروب"
+            alt={t("imageAlt")}
             fill
             priority
             sizes="100vw"
             quality={85}
-            className="object-cover object-center -z-20 select-none"
+            className="-z-20 object-cover object-center select-none"
           />
 
-          <div
-            className="absolute inset-0 -z-10 bg-linear-to-b from-(--blue-darker)/75 via-(--blue-dark)/40 to-(--blue-darker)/65"
-            aria-hidden="true"
-          />
+          <div className="ds-bg-hero-overlay absolute inset-0 -z-10" aria-hidden="true" />
 
-          {/* Main Centered Hero Content */}
-          <header className="relative z-10 w-full max-w-4xl mx-auto flex flex-col items-center text-center">
-            <div className="relative w-full max-w-220 rounded-2xl bg-(--blue-dark)/55 backdrop-blur-lg border border-white/15 ds-shadow-card px-6 sm:px-12 pt-0 pb-7 sm:pb-8">
-              <div className="mx-auto w-fit bg-(--gold-light)/95 backdrop-blur-sm text-(--gold-darker) px-8 sm:px-12 py-2 rounded-b-2xl rounded-t-lg ds-shadow-sm border-x border-b border-(--gold-light-active)">
-                <span className="text-xs sm:text-sm font-bold tracking-wide">
-                  المنصة العقارية الرائدة في مصر
-                </span>
+          <header className="relative z-10 mx-auto flex w-full max-w-4xl flex-col items-center text-center">
+            <div className="ds-bg-hero-glass ds-border-hero-glass ds-shadow-card relative w-full max-w-220 rounded-2xl border px-6 pt-0 pb-7 backdrop-blur-lg sm:px-12 sm:pb-8">
+              <div className="ds-bg-hero-badge ds-text-gold-darker ds-shadow-sm ds-border-muted mx-auto w-fit rounded-t-lg rounded-b-2xl border-x border-b px-8 py-2 backdrop-blur-sm sm:px-12">
+                <span className="text-xs font-bold tracking-wide sm:text-sm">{t("badge")}</span>
               </div>
 
-              <p className="mt-5 sm:mt-6 text-(--gold-normal) text-base sm:text-xl md:text-[21px] font-bold leading-relaxed">
-                نقدم لك تجربة بحث عقارية متكاملة تجمع بين التكنولوجيا المتقدمة
-                والخبرة المحلية
-                <br className="hidden sm:inline" /> لمساعدتك في العثور على
-                المكان المثالي.
+              <p className="ds-text-primary-brand ds-text-hero-subtitle mt-5 leading-relaxed font-bold sm:mt-6">
+                {t("descriptionLine1")}
+                <br className="hidden sm:inline" /> {t("descriptionLine2")}
               </p>
             </div>
 
-            <h1 className="mt-4 sm:mt-5 font-heading text-white text-3xl sm:text-5xl md:text-[54px] font-extrabold leading-tight tracking-tight drop-shadow-[0_4px_20px_rgba(0,0,0,0.65)]">
-              اكتشف منزلك القادم في قلب
+            <h1 className="font-heading ds-text-panel ds-text-hero-title ds-drop-shadow-hero mt-4 leading-tight font-extrabold tracking-tight sm:mt-5">
+              {t("titleLine1")}
               <br />
-              الجمهورية
+              {t("titleLine2")}
             </h1>
           </header>
 

@@ -28,6 +28,35 @@
   },
   "guest": {
     "home": {
+      "hero": {
+        "sectionAriaLabel": "Property search",
+        "imageAlt": "Modern luxury villa facade at sunset",
+        "badge": "Egypt's Leading Real Estate Platform",
+        "descriptionLine1": "We offer an integrated property search experience combining advanced technology with local expertise",
+        "descriptionLine2": "to help you find the ideal place.",
+        "titleLine1": "Discover Your Next Home ",
+        "titleLine2": "in the Heart of the Republic",
+        "search": {
+          "tabsAriaLabel": "Property search category",
+          "formAriaLabel": "Property search form",
+          "locationLabel": "City, neighborhood, or landmark",
+          "locationPlaceholder": "City, neighborhood, or landmark...",
+          "propertyType": "Property Type",
+          "budget": "Budget",
+          "searchButton": "Search",
+          "defaults": {
+            "location": "All areas in Egypt",
+            "propertyType": "All property types",
+            "budget": "Open"
+          },
+          "tabs": {
+            "buy": "Buy",
+            "rent": "Rent",
+            "commercial": "Commercial & Admin",
+            "projects": "New Projects"
+          }
+        }
+      },
       "mapSection": {
         "badge": "New & exclusive",
         "title": "Search with the interactive map",
