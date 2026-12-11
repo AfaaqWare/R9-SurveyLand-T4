@@ -1,0 +1,26 @@
+import { NavigationIcon, TrendingUpIcon } from "@/assets/icons/icons";
+import { UserProfileSummary } from "../types/types";
+
+export const FEATURES = [
+  { key: "location", icon: NavigationIcon },
+  { key: "prices", icon: TrendingUpIcon },
+] as const;
+
+export const ABOUT_HERO_STATS = [
+  { key: "activeUsers", value: "+100,000" },
+  { key: "listedProperties", value: "+50,000" },
+  { key: "realEstateAgents", value: "+500" },
+  { key: "yearsExperience", value: "5" },
+] as const;
+
+export const CURRENT_USER_PROFILE: UserProfileSummary = {
+  name: "محمد عبدالله العمري",
+  initial: "م",
+  verifiedLabel: "حساب موثق",
+  avatarUrl: "/images/mock/user-avatar.jpg",
+};
+
+export const INITIAL_UNREAD_COUNTS = {
+  messages: 4,
+  notifications: 3,
+} as const;
