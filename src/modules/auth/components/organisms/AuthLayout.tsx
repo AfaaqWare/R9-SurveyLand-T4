@@ -1,9 +1,5 @@
-import type { ReactNode } from "react";
+import { AuthLayoutProps } from "../../types/types";
 import { AuthHeader } from "../molecules/AuthHeader";
-
-interface AuthLayoutProps {
-  children: ReactNode;
-}
 
 export function AuthLayout({ children }: AuthLayoutProps) {
   return (
