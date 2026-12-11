@@ -3,6 +3,8 @@
 @import "shadcn/tailwind.css";
 @import "../design-system/variables.css";
 
+
+
 /* Light-only theme. shadcn's `dark:` utilities stay inert because the `.dark`
    class is never applied, and the OS color scheme is ignored. */
 @custom-variant dark (&:is(.dark *));
@@ -237,3 +239,4 @@
 @utility ds-animate-marquee {
   animation: marquee 8s linear infinite;
 }
+

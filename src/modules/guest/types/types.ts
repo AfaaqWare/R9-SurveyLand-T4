@@ -1,3 +1,5 @@
+import { StaticImageData } from "next/image";
+
 // Home page types
 export type CategoryId = "buy" | "rent" | "commercial" | "projects";
 
@@ -29,3 +31,18 @@ export interface AboutStatCardProps {
   label: string;
   className?: string;
 }
+
+
+export type Project = {
+  id: number;
+  title: string;
+  price: number;
+  currency: string;
+  location: string;
+  status: string;
+  bedrooms: number;
+  bathrooms: number;
+  area: number;
+  areaUnit: string;
+  image: StaticImageData;
+};

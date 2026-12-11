@@ -1,4 +1,9 @@
 import { CategoryTab } from "../types/SearchComponentTypes";
+import { avp1 } from "@/assets/images/images";
+import { avp2 } from "@/assets/images/images";
+import { avp3 } from "@/assets/images/images";
+import { Project } from "../types/types";
+
 
 export const CATEGORY_TABS: readonly CategoryTab[] = [
   { id: "buy", label: "شراء" },
@@ -22,4 +27,47 @@ export const BUDGET_RANGES: string[] = [
   "٥ - ١٠ مليون ج.م",
   "١٠ - ٢٠ مليون ج.م",
   "أكثر من ٢٠ مليون ج.م",
+];
+
+export const availableProjects: Project[] = [
+  {
+    "id": 1,
+    "title": "فيلا مودرن مستقلة",
+    "price": 2150000,
+    "currency": "ج.م",
+    "location": "6 أكتوبر، الحزام الأخضر",
+    "status": "قيد الإنشاء",
+    "bedrooms": 4,
+    "bathrooms": 4,
+    "area": 380,
+    "areaUnit": "م²",
+    "image": avp2
+  },
+  {
+    "id": 2,
+    "title": "شقة دوبلكس - الواجهة البحرية",
+    "price": 13900000,
+    "currency": "ج.م",
+    "location": "الإسكندرية، جليم",
+    "status": "قيد الإنشاء",
+    "bedrooms": 3,
+    "bathrooms": 3,
+    "area": 220,
+    "areaUnit": "م²",
+    "image": avp1
+  },
+ {
+    "id": 3,
+    "title": "فيلا مودرن في التجمع الخامس",
+    "price": 28450000,
+    "currency": "ج.م",
+    "location": "القاهرة، حي النرجس",
+    "status": "قيد الإنشاء",
+    "bedrooms": 5,
+    "bathrooms": 4,
+    "area": 450,
+    "areaUnit": "م²",
+    "image": avp3
+  }
+
 ];

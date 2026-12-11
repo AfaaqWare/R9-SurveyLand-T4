@@ -15,11 +15,16 @@ import marqueeItem4 from "@/assets/images/image 8.png"
 import marqueeItem5 from "@/assets/images/image 9.png"
 import marqueeItem6 from "@/assets/images/image 10.png"
 import marqueeItem7 from "@/assets/images/image 12.png"
+import projectsHeroImage from "@/assets/images/043363716acca5815037eb5691ef46172e8de817.jpg"
+import avp1 from '@/assets/images/avp1.jpg'
+import avp2 from '@/assets/images/avp2.jpg'
+import avp3 from '@/assets/images/avp3.jpg'
 
 const marqueItems = [marqueeItem1, marqueeItem2, marqueeItem3, marqueeItem4, marqueeItem5, marqueeItem6, marqueeItem7];
 
 export {
   heroImage,
+  projectsHeroImage,
   mapPreview,
   mapPins,
   heroAbout,
@@ -27,4 +32,7 @@ export {
   avatar2,
   avatar3,
   marqueItems,
+  avp1,
+  avp2,
+  avp3,
 }

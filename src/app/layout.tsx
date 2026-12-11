@@ -46,7 +46,7 @@ export default async function RootLayout({ children }: LayoutProps<"/">) {
             {children}
           </DirectionProvider>
         </NextIntlClientProvider>
-        <Footer />
+        {/* <Footer /> */}
       </body>
     </html>
   );
