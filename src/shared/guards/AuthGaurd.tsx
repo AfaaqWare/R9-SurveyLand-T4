@@ -1,7 +1,7 @@
 import { cookies } from "next/headers";
 import { redirect } from "next/navigation";
 import { ENV } from "@/config/env";
-import { AuthGuardProps } from "../../types/types";
+import { AuthGuardProps } from "../../modules/auth/types/types";
 
 export async function AuthGuard({
   children,
