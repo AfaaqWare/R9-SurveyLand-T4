@@ -14,6 +14,22 @@
   --font-sans: var(--font-cairo), sans-serif;
   --font-heading: var(--font-cairo), sans-serif;
   --font-mono: var(--font-geist-mono), ui-monospace, monospace;
+  --text-title-40: 40px;
+  --leading-title-48: 48px;
+  --text-28: 28px;
+  --leading-40: 40px;
+  --leading-12: 12px;
+
+
+  /* Responsive typography utilities */
+  --text-title-xl: var(--title-xl);
+  --text-title-lg: var(--title-lg);
+  --text-title-md: var(--title-md);
+  --text-title-sm: var(--title-sm);
+  --text-title-xs: var(--title-xs);
+  --text-body-lg: clamp(1rem, 0.95rem + 0.22vw, 1.125rem);
+  --text-body-xl: var(--text-body-xl);
+  --text-dashboard-label: 0.8125rem;
 
   /* Color names Tailwind can use */
   --color-background: var(--background);
@@ -26,10 +42,71 @@
   --color-comment: var(--color-bg-comment);
   --color-primary-foreground: var(--primary-foreground);
   --color-primary-hover: var(--gold-normal-hover);
+  --color-primary-dark: var(--gold-dark);
+  --color-primary-dark-hover: #6F643D;
   --color-secondary: var(--blue-normal);
   --color-secondary-foreground: var(--secondary-foreground);
   --color-secondary-hover: var(--blue-normal-hover);
   --color-blue-dark: var(--blue-dark);
+  /* Brand palette utilities */
+  --color-blue-light: var(--blue-light);
+  --color-blue-light-hover: var(--blue-light-hover);
+  --color-blue-light-active: var(--blue-light-active);
+  --color-blue-normal: var(--blue-normal);
+  --color-blue-normal-hover: var(--blue-normal-hover);
+  --color-blue-normal-active: var(--blue-normal-active);
+  --color-blue-dark-hover: var(--blue-dark-hover);
+  --color-blue-dark-active: var(--blue-dark-active);
+  --color-blue-darker: var(--blue-darker);
+  --color-gold-light: var(--gold-light);
+  --color-gold-light-hover: var(--gold-light-hover);
+  --color-gold-light-active: var(--gold-light-active);
+  --color-gold-normal: var(--gold-normal);
+  --color-gold-normal-hover: var(--gold-normal-hover);
+  --color-gold-normal-active: var(--gold-normal-active);
+  --color-gold-dark: var(--gold-dark);
+  --color-gold-dark-hover: var(--gold-dark-hover);
+  --color-gold-dark-active: var(--gold-dark-active);
+  --color-gold-darker: var(--gold-darker);
+
+  /* Background and text utilities (aliases to existing source tokens) */
+  --color-ui-bg: var(--color-bg);
+  --color-ui-bg-alt: var(--color-bg-alt);
+  --color-ui-bg-card: var(--color-bg-card);
+  --color-ui-form: var(--color-form);
+  --color-ui-bg-survey-form: var(--color-bg-survyForm);
+  --color-ui-bg-disabled: var(--color-bg-disabled);
+  --color-ui-bg-table: var(--color-bg-table);
+  --color-ui-text-primary: var(--color-text-primary);
+  --color-ui-text-secondary: var(--color-text-secondary);
+  --color-ui-text-disabled: var(--color-text-disabled);
+  --color-ui-text-faqcard: var(--color-text-faqcard);
+  --color-ui-text-dash: var(--color-text-dash);
+  --color-ui-text-dash-secondary: var(--color-text-dash-secondary);
+  --color-ui-text-title: var(--color-text-title);
+  --color-ui-text-description: var(--color-text-description);
+  --color-ui-text-gold: var(--color-text-gold);
+  --color-ui-error: var(--color-error);
+  --color-ui-success: var(--color-success);
+  --color-ui-success-bg: var(--color-success-bg);
+  --color-ui-danger-bg: var(--color-danger-bg);
+  --color-ui-role: var(--color-role);
+  --color-ui-role-bg: var(--color-role-bg);
+  --color-dashboard-stats-teal: var(--color-stats-teal);
+  --color-dashboard-stats-teal-bg: var(--color-stats-teal-bg);
+  --color-dashboard-stats-orange: var(--color-stats-orange);
+  --color-dashboard-stats-orange-bg: var(--color-stats-orange-bg);
+  --color-dashboard-stats-green: var(--color-stats-green);
+  --color-dashboard-stats-green-bg: var(--color-stats-green-bg);
+  --color-dashboard-stats-purple: var(--color-stats-purple);
+  --color-dashboard-stats-purple-bg: var(--color-stats-purple-bg);
+  --color-dashboard-stats-blue: var(--color-stats-blue);
+  --color-dashboard-stats-blue-bg: var(--color-stats-blue-bg);
+  --color-dashboard-stats-gray: var(--color-stats-gray);
+  --color-dashboard-stats-gray-bg: var(--color-stats-gray-bg);
+
+  /* Status and dashboard utilities */
+
   --color-muted: var(--muted);
   --color-muted-foreground: var(--muted-foreground);
   --color-accent: var(--accent);
@@ -60,6 +137,7 @@
   --radius-2xl: var(--radius-2xl);
   --radius-3xl: var(--radius-3xl);
   --radius-4xl: var(--radius-4xl);
+  --radius-control: 12px;
 
   /* Shadows */
   --shadow-sm: var(--shadow-sm);
@@ -67,6 +145,23 @@
   --shadow-lg: var(--shadow-lg);
   --shadow-card: var(--shadow-card);
   --shadow-faq-card: var(--shadow-faq-card);
+  --shadow-badge: 0 4px 4px rgba(0, 0, 0, 0.1);
+
+  /* Spacing */
+  --spacing-md: var(--space-md);
+  --spacing-12: 12px;
+  --spacing-10: 10px;
+  --spacing-11: 11px;
+  --spacing-16: 16px;
+  --spacing-2xl: var(--space-2xl);
+  --spacing-xs: var(--space-xs);
+  --spacing-sm: var(--space-sm);
+  --spacing-lg: var(--space-lg);
+  --spacing-xl: var(--space-xl);
+  --spacing-3xl: var(--space-3xl);
+  --spacing-4xl: var(--space-4xl);
+  --spacing-5xl: var(--space-5xl);
+
 }
 
 @layer theme {
@@ -250,13 +345,15 @@
     --space-xs: 4px;
     --space-dashboard-control-offset: 7px;
     --space-dashboard-option-gap: 9px;
-    --space-sm: 8px;
+    --space-xs: 8px;
+    --space-sm: 12px;
     --space-md: 16px;
     --space-lg: 20px;
     --space-xl: 24px;
     --space-2xl: 28px;
     --space-3xl: 32px;
     --space-4xl: 36px;
+    --space-5xl: 72px;
     --space-section: clamp(2.5rem, 1.75rem + 3vw, 4.25rem); /* 40 → 68px */
 
     /* Motion */

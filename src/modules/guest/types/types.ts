@@ -1,3 +1,5 @@
+import { StaticImageData } from "next/image";
+
 // Home page types
 import { ElementType } from "react";
 export type CategoryId = "buy" | "rent" | "commercial" | "projects";
@@ -31,6 +33,20 @@ export interface AboutStatCardProps {
   className?: string;
 }
 
+
+export type Project = {
+  id: number;
+  title: string;
+  price: number;
+  currency: string;
+  location: string;
+  status: string;
+  bedrooms: number;
+  bathrooms: number;
+  area: number;
+  areaUnit: string;
+  image: StaticImageData;
+};
 export type SearchPropType = {
   onSearchSubmit?: (filters: SearchFilters) => void;
   filters: FilterType;
