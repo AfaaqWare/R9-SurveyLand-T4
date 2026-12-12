@@ -9,4 +9,7 @@ export {
   BedDouble as BedIcon,
   VectorSquare as AreaIcon,
   SearchAlert as SearchAlertIcon,
+  Search as SearchIcon,
+  Calendar as CalendarIcon,
+  FileText as FileTextIcon
 } from "lucide-react"
