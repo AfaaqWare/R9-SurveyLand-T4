@@ -6,7 +6,7 @@ import { cards } from "../../utils/testimonial-cards-data";
  
 export default function TestimonialCard() {
   return (
-    <div className="flex flex-wrap m-[16px] items-center justify-center gap-[36px] ">
+    <div className="flex flex-col md:flex-row m-[16px] items-center justify-center gap-[36px] ">
       {cards.map((card) => (
         <div
           className="card p-4 border-1 w-full md:w-1/4 border-[#B9A666] rounded-[5px]"

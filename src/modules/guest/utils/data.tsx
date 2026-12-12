@@ -4,6 +4,8 @@ import { avp2 } from "@/assets/images/images";
 import { avp3 } from "@/assets/images/images";
 import { Project } from "../types/types";
 
+import { CategoryTab } from "../types/types";
+import type { TermItem } from "@/modules/guest/types/types";
 
 export const CATEGORY_TABS: readonly CategoryTab[] = [
   { id: "buy", label: "شراء" },
@@ -70,4 +72,15 @@ export const availableProjects: Project[] = [
     "image": avp3
   }
 
+];
+// Terms and Conditions page data
+export const TERMS_LIST: readonly TermItem[] = [
+  { key: "acceptance", number: "01" },
+  { key: "serviceNature", number: "02" },
+  { key: "userAccount", number: "03" },
+  { key: "intellectualProperty", number: "04" },
+  { key: "acceptableUse", number: "05" },
+  { key: "disclaimer", number: "06" },
+  { key: "governingLaw", number: "07" },
+  { key: "updates", number: "08" },
 ];
