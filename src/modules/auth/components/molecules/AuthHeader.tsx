@@ -2,7 +2,7 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useTranslations } from "next-intl";
-import { X } from "lucide-react";
+import { CloseIcon } from "@/assets/icons/icons";
 import { cn } from "@/lib/utils";
 export function AuthHeader() {
   const pathname = usePathname();
@@ -41,7 +41,7 @@ export function AuthHeader() {
           aria-label={t("closeLabel")}
           className="ds-text-secondary-brand hover:bg-accent ds-transition-fast focus-visible:ring-ring flex size-8 items-center justify-center rounded-full focus-visible:ring-2 focus-visible:outline-none"
         >
-          <X className="size-4" strokeWidth={2} />
+          <CloseIcon className="size-4" strokeWidth={2} />
         </Link>
       </div>
 
